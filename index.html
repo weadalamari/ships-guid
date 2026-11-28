@@ -59,6 +59,9 @@
   .main-wide p { margin-bottom:0; }
   .main-wide .main-link { flex-shrink:0; background:#6f95bd; color:#fff; padding:9px 20px; border-radius:24px; }
   .main-wide:hover .main-link { background:#3a6288; }
+  .main-card.main-wide.main-quiz { background:linear-gradient(90deg,rgba(255,247,222,0.85),rgba(219,233,247,0.8)); }
+  .main-quiz .main-link { background:#c9a03e; }
+  .main-quiz:hover .main-link { background:#a5821f; }
   @media (max-width:700px) { .main-card.main-wide { flex-direction:column; align-items:flex-start; gap:12px; } }
   .facts-grid { max-width:900px; margin:0 auto; padding:0 10px; display:grid; grid-template-columns:repeat(auto-fill,minmax(220px,1fr)); gap:14px; }
   .fact-card { background:rgba(255,255,255,0.6); border:1px solid rgba(160,190,220,0.5); border-radius:16px; padding:22px 18px; text-align:center; backdrop-filter:blur(6px); transition:transform .3s,box-shadow .3s; }
@@ -334,6 +337,14 @@
       <p data-i18n="idx_c_blog_p">10 مقالات عن السلامة، الرياح، المد، العقد، الملاحة وتاريخ سفن العرب.</p>
     </div>
     <span class="main-link" data-i18n="idx_link">تصفح القسم ←</span>
+  </a>
+  <a href="quiz.html" class="main-card main-wide main-quiz">
+    <div class="main-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="1.5"/><path d="M12 2v4M12 18v4M2 12h4M18 12h4M5 5l3 3M16 16l3 3M5 19l3-3M16 8l3-3"/></svg></div>
+    <div class="wide-body">
+      <h4 data-i18n="idx_c_quiz_h">اختبار: أي بحّار أنت؟</h4>
+      <p data-i18n="idx_c_quiz_p">12 سؤال تكشف نمط شخصيتك (مثل ENTP)، ودورك في الطاقم، والقارب اللي يناسبك… وهل تنفع تكون قبطان؟</p>
+    </div>
+    <span class="main-link" data-i18n="idx_quiz_btn">ابدأ الاختبار ←</span>
   </a>
 </div>
 

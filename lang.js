@@ -17,6 +17,11 @@ console.log('lang.js v14 loaded');
     blog_h1:       { ar: 'مدونة البحر', en: 'Sea Blog', zh: '海洋博客' },
     blog_subtitle: { ar: '10 مقالات لكل من يحب البحر والقوارب', en: '10 articles for everyone who loves the sea and boats', zh: '为热爱大海和船只的人准备的10篇文章' },
     blog_note:     { ar: '', en: 'Blog posts are written in Arabic.', zh: '博客文章以阿拉伯语撰写。' },
+    idx_c_quiz_h:  { ar: 'اختبار: أي بحّار أنت؟', en: 'Quiz: What Kind of Sailor Are You?', zh: '测试：你是哪种水手？' },
+    idx_c_quiz_p:  { ar: '12 سؤال تكشف نمط شخصيتك (مثل ENTP)، ودورك في الطاقم، والقارب اللي يناسبك… وهل تنفع تكون قبطان؟', en: '12 questions reveal your personality type (like ENTP), your crew role, your ideal boat… and whether you could be a captain.', zh: '12道题揭示你的性格类型（如ENTP）、你在船员中的角色、适合你的船……以及你能否当船长。' },
+    idx_quiz_btn:  { ar: 'ابدأ الاختبار ←', en: 'Take the quiz →', zh: '开始测试 →' },
+    quiz_h1:       { ar: 'أي بحّار أنت؟', en: 'What Kind of Sailor Are You?', zh: '你是哪种水手？' },
+    quiz_sub:      { ar: 'اختبر شخصيتك واكتشف مكانك في الطاقم', en: 'Test your personality and find your place in the crew', zh: '测试你的性格，找到你在船员中的位置' },
     idx_c_blog_h:  { ar: 'مدونة البحر', en: 'Sea Blog', zh: '海洋博客' },
     idx_c_blog_p:  { ar: '10 مقالات عن السلامة، الرياح، المد، العقد، الملاحة وتاريخ سفن العرب.', en: '10 articles on safety, wind, tides, knots, navigation and the history of Arab ships.', zh: '10篇关于安全、风、潮汐、绳结、航海和阿拉伯船只历史的文章。' },
 

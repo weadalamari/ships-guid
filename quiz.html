@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>اختبار: أي بحّار أنت؟ اكتشف نمط شخصيتك والقارب اللي يناسبك</title>
+<meta name="description" content="اختبار شخصية بحري ممتع: جاوب على 12 سؤال واكتشف نمط شخصيتك (مثل ENTP وINFJ)، ودورك في الطاقم، والقارب اللي يناسبك، وهل تنفع تكون قبطان!">
+<link rel="canonical" href="https://weadalamari.github.io/ships-guid/quiz.html">
+<meta property="og:title" content="أي بحّار أنت؟ — اختبار دليل البحر">
+<meta property="og:description" content="12 سؤال تكشف نمط شخصيتك والقارب اللي يناسبك وهل تنفع تكون قبطان.">
+<link rel="icon" type="image/x-icon" href="favicon.ico">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Noto+Naskh+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+  .qz-wrap { max-width:720px; margin:0 auto; }
+  .qz-card { background:rgba(255,255,255,0.75); border:1px solid rgba(160,190,220,0.5); border-radius:22px; padding:28px 30px;
+    backdrop-filter:blur(8px); box-shadow:0 8px 30px rgba(80,120,170,0.13); }
+  .qz-card, .qz-card p, .qz-card li, .qz-card button { font-family:'Noto Naskh Arabic','Amiri',serif; }
+  .qz-hidden { display:none !important; }
+
+  /* البداية */
+  .qz-start { text-align:center; }
+  .qz-start h2 { justify-content:center; border:none; margin:6px 0 8px; font-size:1.5rem; }
+  .qz-start h2::before { display:none; }
+  .qz-start p { color:#3a5a7d; font-size:1.02rem; line-height:2; }
+  .qz-pills { display:flex; flex-wrap:wrap; justify-content:center; gap:8px; margin:16px 0 20px; }
+  .qz-pills span { background:#e3effa; color:#2a5486; border-radius:20px; padding:4px 14px; font-size:.88rem; }
+  .qz-note { font-size:.8rem !important; color:#7a93ad !important; margin-top:12px; }
+  .qz-btn { font-family:'Noto Naskh Arabic',serif; font-weight:700; font-size:1.05rem; color:#fff; background:#6f95bd; border:none;
+    border-radius:30px; padding:12px 34px; cursor:pointer; transition:.25s; box-shadow:0 6px 18px rgba(80,120,170,0.25); }
+  .qz-btn:hover { background:#3a6288; transform:translateY(-2px); }
+  .qz-btn.ghost { background:transparent; color:#2a5486; border:1.5px solid #8aaecf; box-shadow:none; }
+  .qz-btn.ghost:hover { background:rgba(111,149,189,0.15); }
+
+  /* الأسئلة */
+  .qz-top { display:flex; justify-content:space-between; align-items:center; margin-bottom:10px; color:#5c87b5; font-size:.9rem; }
+  .qz-back { background:none; border:none; color:#5c87b5; cursor:pointer; font-size:.9rem; }
+  .qz-back:disabled { opacity:.3; cursor:default; }
+  .qz-bar { height:8px; background:#dbe9f7; border-radius:8px; overflow:hidden; margin-bottom:22px; }
+  .qz-bar i { display:block; height:100%; width:0; background:linear-gradient(90deg,#6f95bd,#3a6288); border-radius:8px; transition:width .4s; }
+  .qz-scene { font-size:2.4rem; text-align:center; margin-bottom:6px; line-height:1; }
+  .qz-scene svg { width:64px; height:64px; stroke:#3a6288; stroke-width:1.6; fill:none; stroke-linecap:round; stroke-linejoin:round; }
+  .qz-q { font-size:1.28rem; font-weight:700; color:#1e3d60; text-align:center; line-height:1.9; margin-bottom:20px; }
+  .qz-opts { display:grid; gap:12px; }
+  .qz-opt { text-align:right; background:#fff; border:2px solid #d3e2f1; border-radius:16px; padding:14px 18px; font-size:1.02rem;
+    color:#2a4360; cursor:pointer; transition:.2s; line-height:1.8; display:flex; gap:12px; align-items:center; }
+  .qz-opt b { flex-shrink:0; width:30px; height:30px; border-radius:50%; background:#e3effa; color:#3a6288; display:flex; align-items:center; justify-content:center; font-size:.9rem; }
+  .qz-opt:hover { border-color:#6f95bd; background:#f3f8fd; transform:translateX(-3px); }
+  .qz-opt.sel { border-color:#3a6288; background:#e3effa; }
+  .qz-opt.sel b { background:#3a6288; color:#fff; }
+  .qz-fade { animation:qzf .35s ease; }
+  @keyframes qzf { from { opacity:0; transform:translateY(8px);} to { opacity:1; transform:none; } }
+
+  /* النتيجة */
+  .qz-res-img { border-radius:18px; overflow:hidden; margin:-6px -8px 18px; border:1px solid rgba(160,190,220,0.5); }
+  .qz-res-img svg { width:100%; height:auto; display:block; }
+  .qz-type { text-align:center; }
+  .qz-type .code { font-family:'Cormorant Garamond',serif; font-weight:700; font-size:3rem; letter-spacing:6px; color:#1e3d60; line-height:1.1; direction:ltr; }
+  .qz-type .role { font-size:1.45rem; font-weight:700; color:#2a5486; margin-top:4px; }
+  .qz-type .boat { display:inline-block; margin-top:8px; background:#e3effa; color:#1e4a78; border-radius:20px; padding:4px 16px; font-size:.95rem; }
+  .qz-desc { color:#2f5279; font-size:1.04rem; line-height:2.05; margin:18px 0 10px; }
+  .qz-h { font-weight:700; color:#1e4a78; margin:18px 0 8px; font-size:1.05rem; }
+  .qz-strengths { list-style:none; display:flex; flex-wrap:wrap; gap:8px; }
+  .qz-strengths li { background:#e5f4ee; color:#2f7d61; border-radius:20px; padding:4px 14px; font-size:.92rem; }
+  .qz-axis { display:grid; gap:10px; }
+  .qz-axis .row { display:grid; grid-template-columns:90px 1fr 90px; gap:10px; align-items:center; font-size:.85rem; color:#3a5a7d; }
+  .qz-axis .row span:last-child { text-align:left; }
+  .qz-axis .track { height:10px; background:#dbe9f7; border-radius:10px; position:relative; overflow:hidden; }
+  .qz-axis .track i { position:absolute; top:0; bottom:0; right:0; background:linear-gradient(90deg,#9cbbe0,#3a6288); border-radius:10px; }
+  .qz-axis .row b { color:#1e3d60; }
+  .qz-cap { background:linear-gradient(135deg,#1e3d60,#2a5486); color:#eaf2fb; border-radius:18px; padding:18px 20px; margin-top:20px; }
+  .qz-cap .t { display:flex; justify-content:space-between; align-items:center; font-weight:700; margin-bottom:10px; }
+  .qz-cap .t span:last-child { font-family:'Cormorant Garamond',serif; font-size:1.7rem; color:#ffd97a; direction:ltr; }
+  .qz-cap .track { height:12px; background:rgba(255,255,255,0.15); border-radius:12px; overflow:hidden; }
+  .qz-cap .track i { display:block; height:100%; width:0; background:linear-gradient(90deg,#ffd97a,#ffb347); border-radius:12px; transition:width 1.2s ease; }
+  .qz-cap p { color:#dbe9f7; font-size:.95rem; margin-top:10px; line-height:1.9; }
+  .qz-tip { background:#fbf3dc; border-right:5px solid #c9a03e; border-radius:12px; padding:12px 16px; color:#5c4a1e; font-size:.97rem; line-height:1.9; margin-top:16px; }
+
+  .qz-share { margin-top:24px; text-align:center; }
+  .qz-share .row { display:flex; flex-wrap:wrap; justify-content:center; gap:10px; margin-top:12px; }
+  .qz-sbtn { display:inline-flex; align-items:center; gap:7px; border-radius:24px; padding:9px 18px; font-size:.92rem; font-weight:700;
+    text-decoration:none; cursor:pointer; border:none; font-family:'Noto Naskh Arabic',serif; transition:.2s; }
+  .qz-sbtn svg { width:18px; height:18px; fill:currentColor; }
+  .qz-sbtn.wa { background:#25d366; color:#fff; } .qz-sbtn.x { background:#111; color:#fff; } .qz-sbtn.cp { background:#e3effa; color:#1e4a78; }
+  .qz-sbtn:hover { transform:translateY(-2px); filter:brightness(1.05); }
+  .qz-toast { position:fixed; bottom:24px; left:50%; transform:translateX(-50%) translateY(20px); background:#1e3d60; color:#fff; padding:10px 22px;
+    border-radius:24px; font-family:'Noto Naskh Arabic',serif; opacity:0; transition:.3s; z-index:50; pointer-events:none; }
+  .qz-toast.on { opacity:1; transform:translateX(-50%) translateY(0); }
+  .qz-actions { display:flex; justify-content:center; gap:10px; flex-wrap:wrap; margin-top:18px; }
+  .qz-shared-note { text-align:center; background:#e3effa; color:#1e4a78; border-radius:12px; padding:10px; margin-bottom:16px; font-size:.95rem; }
+  @media (max-width:600px){ .qz-card{ padding:20px 18px; } .qz-q{ font-size:1.12rem; } .qz-type .code{ font-size:2.4rem; } .qz-axis .row{ grid-template-columns:70px 1fr 70px; font-size:.78rem; } }
+</style>
+</head>
+<body>
+
+<nav>
+  <a href="index.html">الرئيسية</a>
+  <a href="build.html">بناء قارب</a>
+  <a href="weather.html">الطقس والمد</a>
+  <a href="books.html">الكتب</a>
+  <a href="websites.html">المواقع</a>
+  <a href="youtube.html">يوتيوب</a>
+  <a href="glossary.html">المصطلحات</a>
+  <a href="blog.html">المدونة</a>
+</nav>
+
+<div class="banner">
+  <svg viewBox="0 0 900 200" xmlns="http://www.w3.org/2000/svg">
+    <defs><linearGradient id="qbg" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#e3effa"/><stop offset="100%" stop-color="#a3c3e0"/></linearGradient></defs>
+    <rect width="900" height="200" fill="url(#qbg)"/>
+    <circle cx="140" cy="55" r="24" fill="#ffd97a" opacity=".85" class="sun-glow"/>
+    <g class="bird"><path d="M700 45 q8 -8 16 0 q8 -8 16 0" stroke="#3a6288" stroke-width="1.6" fill="none"/></g>
+    <g transform="translate(450,100)">
+      <circle r="62" fill="#fff" opacity=".7" stroke="#6f95bd" stroke-width="3"/>
+      <g stroke="#8b6f4a" stroke-width="7" stroke-linecap="round">
+        <line x1="0" y1="-78" x2="0" y2="78"/><line x1="-78" y1="0" x2="78" y2="0"/>
+        <line x1="-55" y1="-55" x2="55" y2="55"/><line x1="-55" y1="55" x2="55" y2="-55"/>
+      </g>
+      <circle r="46" fill="none" stroke="#8b6f4a" stroke-width="10"/>
+      <circle r="14" fill="#5a3e1f"/>
+      <text y="7" text-anchor="middle" font-family="serif" font-size="18" font-weight="700" fill="#ffd97a">?</text>
+    </g>
+    <g transform="translate(250,135)" class="boat-float"><path d="M-30 0 L30 0 L22 12 L-22 12Z" fill="#8b6f4a"/><line x1="0" y1="0" x2="0" y2="-45" stroke="#5a3e1f" stroke-width="2"/><path d="M2 -43 L2 -3 L28 -3Z" fill="#f5f0e0"/></g>
+    <g transform="translate(660,140)" class="boat-float"><path d="M-26 0 L26 0 L20 10 L-20 10Z" fill="#6f95bd"/><line x1="0" y1="0" x2="0" y2="-38" stroke="#3a6288" stroke-width="2"/><path d="M2 -36 L2 -3 L24 -3Z" fill="#fff"/></g>
+    <path class="wave-1" d="M0 172 Q30 164 60 172 T120 172 T180 172 T240 172 T300 172 T360 172 T420 172 T480 172 T540 172 T600 172 T660 172 T720 172 T780 172 T840 172 T900 172 T960 172 V200 H0Z" fill="#7aa8d0" opacity=".55"/>
+    <path class="wave-2" d="M0 184 Q30 177 60 184 T120 184 T180 184 T240 184 T300 184 T360 184 T420 184 T480 184 T540 184 T600 184 T660 184 T720 184 T780 184 T840 184 T900 184 T960 184 V200 H0Z" fill="#5c87b5" opacity=".6"/>
+  </svg>
+</div>
+
+<header>
+  <h1 data-i18n="quiz_h1">أي بحّار أنت؟</h1>
+  <p class="subtitle" data-i18n="quiz_sub">اختبر شخصيتك واكتشف مكانك في الطاقم</p>
+</header>
+
+<div class="container qz-wrap">
+
+  <!-- البداية -->
+  <section class="qz-card qz-start" id="start">
+    <h2>تخيّل إنك على ظهر سفينة…</h2>
+    <p>جاوب على <strong>12 موقف بحري</strong> بعفوية، وبنكشف لك <strong>نمط شخصيتك</strong> (مثل ENTP أو ISFJ)، و<strong>دورك في الطاقم</strong>، و<strong>القارب اللي يشبهك</strong>… وهل فعلًا <strong>تنفع تكون قبطان؟</strong></p>
+    <div class="qz-pills"><span>⏱ دقيقتين</span><span>12 سؤال</span><span>16 نتيجة مختلفة</span><span>شارك نتيجتك</span></div>
+    <button class="qz-btn" id="go">ابدأ الرحلة ←</button>
+    <p class="qz-note">الاختبار للمتعة ومستوحى من فكرة الأنماط الستة عشر للشخصية، وما هو تقييم نفسي علمي.</p>
+  </section>
+
+  <!-- الأسئلة -->
+  <section class="qz-card qz-hidden" id="quiz">
+    <div class="qz-top"><span id="count">السؤال 1 من 12</span><button class="qz-back" id="back">→ السابق</button></div>
+    <div class="qz-bar"><i id="bar"></i></div>
+    <div id="qbox"></div>
+  </section>
+
+  <!-- النتيجة -->
+  <section class="qz-card qz-hidden" id="result"></section>
+
+</div>
+
+<div class="qz-toast" id="toast">تم نسخ الرابط ✓</div>
+
+<footer>
+  دليل البحر والقوارب
+  <svg viewBox="0 0 24 24"><circle cx="12" cy="5" r="2.5"/><line x1="12" y1="7.5" x2="12" y2="21"/><line x1="7" y1="12" x2="17" y2="12"/><path d="M4 15c0 4.5 3.5 6.5 8 6.5s8-2 8-6.5"/></svg>
+</footer>
+
+<script src="lang.js"></script>
+<script>
+(function(){
+'use strict';
+
+/* ======== الأسئلة: كل خيار يضيف نقطة لحرف ======== */
+var ICON = {
+  port:'<svg viewBox="0 0 24 24"><path d="M3 20h18"/><path d="M5 20V10l4-3 4 3v10"/><path d="M15 20v-6h4v6"/><path d="M9 13h0"/></svg>',
+  crew:'<svg viewBox="0 0 24 24"><circle cx="8" cy="8" r="3"/><circle cx="16" cy="8" r="3"/><path d="M2 20c0-3.5 2.7-6 6-6s6 2.5 6 6"/><path d="M14 14.5c.6-.3 1.3-.5 2-.5 3.3 0 6 2.5 6 6"/></svg>',
+  moon:'<svg viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg>',
+  map:'<svg viewBox="0 0 24 24"><path d="M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2z"/><line x1="9" y1="4" x2="9" y2="18"/><line x1="15" y1="6" x2="15" y2="20"/></svg>',
+  scroll:'<svg viewBox="0 0 24 24"><path d="M6 4h11a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H7"/><path d="M6 4a2 2 0 0 0-2 2v1h4V6a2 2 0 0 0-2-2z"/><path d="M10 10l2 2 3-3"/></svg>',
+  wheel:'<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="1.5"/><path d="M12 2v4M12 18v4M2 12h4M18 12h4M5 5l3 3M16 16l3 3M5 19l3-3M16 8l3-3"/></svg>',
+  storm:'<svg viewBox="0 0 24 24"><path d="M7 15a4 4 0 1 1 1-7.9A5 5 0 0 1 18 9a3.5 3.5 0 0 1 0 7H7z"/><path d="M12 15l-2 4h3l-2 4"/></svg>',
+  route:'<svg viewBox="0 0 24 24"><circle cx="6" cy="18" r="2"/><circle cx="18" cy="6" r="2"/><path d="M8 18h6a3 3 0 0 0 0-6h-4a3 3 0 0 1 0-6h6"/></svg>',
+  star:'<svg viewBox="0 0 24 24"><path d="M12 3l2.6 5.6 6.1.7-4.5 4.2 1.2 6L12 16.6 6.6 19.5l1.2-6L3.3 9.3l6.1-.7z"/></svg>',
+  list:'<svg viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h4"/></svg>',
+  wind:'<svg viewBox="0 0 24 24"><path d="M3 8h10a3 3 0 1 0-3-3"/><path d="M3 12h15a3 3 0 1 1-3 3"/><path d="M3 16h7"/></svg>',
+  island:'<svg viewBox="0 0 24 24"><path d="M2 20c3-2 6-2 10-2s7 0 10 2"/><path d="M12 18c0-4 1-8 0-11"/><path d="M12 7c-3-2-6-1-7 1 2-1 4-1 7-1zM12 7c3-2 6-1 7 1-2-1-4-1-7-1z"/></svg>'
+};
+var Q = [
+  {i:'port', q:'وصلتم الميناء بعد رحلة طويلة… وش أول شي تسويه؟', a:['تروح للمقهى المزدحم وتسولف مع البحّارة والصيادين','تقعد على طرف الرصيف تتأمل الغروب لحالك'], k:['E','I']},
+  {i:'crew', q:'في رحلة جماعية على القارب، وين تلقى نفسك غالبًا؟', a:['في وسط الطاقم، تنكّت وتنشر الحماس','عند المقدمة، تراقب البحر بهدوء'], k:['E','I']},
+  {i:'moon', q:'بعد يوم طويل ومتعب في البحر، كيف ترتاح؟', a:['سهرة على السطح مع الطاقم وقصص لين آخر الليل','كتاب وكوب شاي في قمرتك بهدوء'], k:['E','I']},
+  {i:'map', q:'القبطان يشرح خطة الرحلة… وش يشد انتباهك أكثر؟', a:['التفاصيل: المسافة والوقود والطقس ووقت الوصول','الصورة الكبيرة: وين بنوصل ووش ممكن نكتشف'], k:['S','N']},
+  {i:'scroll', q:'لقيت خريطة بحرية قديمة في صندوق خشبي…', a:['تدقق في الإحداثيات والأعماق وتشوف إذا هي دقيقة','تتخيل القصص والكنوز اللي ورا الرموز الغريبة'], k:['S','N']},
+  {i:'wheel', q:'تبي تتعلم الإبحار… كيف تحب تتعلم؟', a:['خطوة بخطوة بالتجربة العملية على القارب','تفهم النظرية أول: كيف الريح تحرك الشراع'], k:['S','N']},
+  {i:'storm', q:'واحد من الطاقم غلط غلطة أخّرت الرحلة ساعتين…', a:['تحلل وش صار بالضبط وتحط حل يمنع تكرارها','تطمّنه أول وتتأكد إنه مو متضايق'], k:['T','F']},
+  {i:'route', q:'لازم تختار طريق العودة…', a:['الأسرع والأكثر منطقية حسب الأرقام','اللي يريح الطاقم ويخليهم مبسوطين حتى لو أطول'], k:['T','F']},
+  {i:'star', q:'وش أهم صفة لازم تكون في القبطان؟', a:['قرارات حازمة وعادلة حتى لو ما أعجبت الكل','يهتم بطاقمه ويفهم مشاعرهم'], k:['T','F']},
+  {i:'list', q:'قبل الرحلة بيوم…', a:['قائمة تجهيزات مرتبة وجدول زمني واضح','تجهز الأساسيات وتشوف الباقي هناك'], k:['J','P']},
+  {i:'wind', q:'الريح تغيّرت فجأة والخطة لازم تتغير…', a:['تتضايق شوي وتبي خطة جديدة واضحة بسرعة','تستمتع بالمفاجأة وتتأقلم بسهولة'], k:['J','P']},
+  {i:'island', q:'ظهرت قدامكم جزيرة جميلة ما كانت في الخطة…', a:['نكمل حسب الخطة، والجزيرة مرة ثانية','نلف عليها! المغامرة أهم من الجدول'], k:['J','P']}
+];
+
+/* ======== القوارب (رسومات SVG) ======== */
+var W = '<path d="M0 140 Q25 132 50 140 T100 140 T150 140 T200 140 T250 140 T300 140 V170 H0Z" fill="#7aa8d0" opacity=".55"/><path d="M0 152 Q25 145 50 152 T100 152 T150 152 T200 152 T250 152 T300 152 V170 H0Z" fill="#5c87b5" opacity=".6"/>';
+var BOAT = {
+  tall: W+'<g transform="translate(150,132)"><path d="M-100 -10 L100 -10 L80 12 L-82 12Z" fill="#8b6f4a" stroke="#5a3e1f" stroke-width="2"/><g stroke="#5a3e1f" stroke-width="3"><line x1="-50" y1="-10" x2="-50" y2="-110"/><line x1="0" y1="-10" x2="0" y2="-125"/><line x1="50" y1="-10" x2="50" y2="-105"/></g><g fill="#f5f0e0" stroke="#c9a36b"><rect x="-72" y="-98" width="44" height="30" rx="3"/><rect x="-70" y="-62" width="40" height="40" rx="3"/><rect x="-24" y="-115" width="48" height="34" rx="3"/><rect x="-22" y="-75" width="44" height="52" rx="3"/><rect x="28" y="-95" width="44" height="30" rx="3"/><rect x="30" y="-60" width="40" height="38" rx="3"/></g><path d="M0 -125 l14 5 l-14 5z" fill="#e05a4a"/></g>',
+  yacht: W+'<g transform="translate(150,130)"><path d="M-80 -6 L85 -6 L70 12 L-70 12Z" fill="#fff" stroke="#3a6288" stroke-width="2"/><rect x="-30" y="-18" width="50" height="12" rx="4" fill="#dbe9f7" stroke="#3a6288" stroke-width="1.5"/><line x1="0" y1="-6" x2="0" y2="-120" stroke="#3a6288" stroke-width="2.5"/><path d="M3 -118 L3 -12 L68 -12Z" fill="#f5f0e0" stroke="#c9a36b"/><path d="M-3 -105 L-3 -12 L-50 -12Z" fill="#6f95bd"/></g><circle cx="255" cy="32" r="14" fill="#ffd97a" opacity=".85"/>',
+  wood: W+'<g transform="translate(150,128)"><path d="M-75 -10 Q0 -2 75 -10 L60 16 Q0 22 -60 16Z" fill="#b5895a" stroke="#5a3e1f" stroke-width="2"/><g stroke="#5a3e1f" stroke-width="1.2" opacity=".6"><path d="M-70 -3 Q0 5 70 -3"/><path d="M-64 7 Q0 14 64 7"/></g><rect x="-10" y="-10" width="20" height="5" fill="#8b6f4a"/></g><g transform="translate(60,48) rotate(-25)"><rect x="-4" y="0" width="8" height="34" rx="2" fill="#8b6f4a"/><rect x="-10" y="-14" width="20" height="16" rx="2" fill="#9aa6b2"/></g><g transform="translate(240,50)" stroke="#3a6288" stroke-width="2" fill="none"><circle r="16"/><circle r="5"/><path d="M0 -24v8M0 16v8M-24 0h8M16 0h8"/></g>',
+  speed: '<path d="M0 140 Q25 132 50 140 T100 140 T150 140 T200 140 T250 140 T300 140 V170 H0Z" fill="#7aa8d0" opacity=".55"/><path d="M20 138 Q60 120 100 136" stroke="#fff" stroke-width="3" fill="none"/><path d="M10 146 Q50 132 90 144" stroke="#fff" stroke-width="2" fill="none" opacity=".7"/><g transform="translate(175,122) rotate(-6)"><path d="M-80 0 L70 -4 Q95 -2 98 8 L-70 16Z" fill="#e05a4a" stroke="#a1473a" stroke-width="2"/><path d="M-40 -2 L20 -4 L10 -22 L-25 -20Z" fill="#dbe9f7" stroke="#3a6288" stroke-width="1.5"/><rect x="-86" y="-2" width="10" height="20" rx="2" fill="#333"/></g><g stroke="#6f95bd" stroke-width="2" stroke-linecap="round"><line x1="20" y1="80" x2="60" y2="80"/><line x1="10" y1="95" x2="45" y2="95"/></g>',
+  kayak: W+'<g transform="translate(150,132)"><path d="M-95 0 Q0 16 95 0 Q0 -12 -95 0Z" fill="#f28c38" stroke="#c4621a" stroke-width="2"/><ellipse cx="0" cy="-1" rx="14" ry="5" fill="#1e3d60" opacity=".6"/><circle cx="0" cy="-20" r="7" fill="#e8c9a0"/><path d="M-6 -13 L6 -13 L8 -2 L-8 -2Z" fill="#6f95bd"/><line x1="-55" y1="-45" x2="55" y2="20" stroke="#5a3e1f" stroke-width="3"/><path d="M-62 -50 l14 3 l-6 10z" fill="#3a6288"/><path d="M62 25 l-14 -3 l6 -10z" fill="#3a6288"/></g><g transform="translate(240,40)"><path d="M0 -10 L3 -3 L10 0 L3 3 L0 10 L-3 3 L-10 0 L-3 -3Z" fill="#ffd97a"/></g><g transform="translate(60,35)"><path d="M0 -7 L2 -2 L7 0 L2 2 L0 7 L-2 2 L-7 0 L-2 -2Z" fill="#ffd97a"/></g>',
+  dhow: W+'<g transform="translate(150,128)"><path d="M-95 -18 Q-60 -8 0 -8 Q60 -8 100 -32 L80 8 Q0 16 -75 8Z" fill="#8b6f4a" stroke="#5a3e1f" stroke-width="2"/><line x1="-10" y1="-10" x2="-15" y2="-105" stroke="#5a3e1f" stroke-width="3"/><path d="M-75 -40 L60 -115 Q25 -60 -8 -14 Q-45 -20 -75 -40Z" fill="#f3e6c6" stroke="#c9a36b" stroke-width="1.5"/><line x1="-75" y1="-40" x2="60" y2="-115" stroke="#5a3e1f" stroke-width="2"/><path d="M-15 -105 l12 4 l-12 4z" fill="#e05a4a"/></g><circle cx="262" cy="30" r="13" fill="#ffd97a" opacity=".85"/>',
+  cat: W+'<g transform="translate(150,130)"><path d="M-80 -4 L-10 -4 L-16 10 L-74 10Z" fill="#fff" stroke="#3a6288" stroke-width="2"/><path d="M10 -4 L80 -4 L74 10 L16 10Z" fill="#fff" stroke="#3a6288" stroke-width="2"/><rect x="-60" y="-14" width="120" height="10" rx="3" fill="#dbe9f7" stroke="#3a6288" stroke-width="1.5"/><line x1="0" y1="-14" x2="0" y2="-118" stroke="#3a6288" stroke-width="2.5"/><path d="M3 -115 L3 -20 L62 -20Z" fill="#ffd97a" stroke="#c9a03e"/><path d="M-3 -100 L-3 -20 L-48 -20Z" fill="#7ec8c0"/></g><g transform="translate(55,45)" stroke="#3a6288" stroke-width="1.6" fill="none"><path d="M-12 0 q6 -6 12 0 q6 -6 12 0"/></g>',
+  rescue: W+'<g transform="translate(150,128)"><path d="M-85 -10 L85 -10 L70 14 L-70 14Z" fill="#e05a4a" stroke="#a1473a" stroke-width="2"/><rect x="-85" y="-14" width="170" height="6" fill="#fff"/><rect x="-35" y="-46" width="60" height="32" rx="4" fill="#fff" stroke="#3a6288" stroke-width="2"/><rect x="-28" y="-40" width="14" height="10" fill="#9cc3e6"/><rect x="-8" y="-40" width="14" height="10" fill="#9cc3e6"/><line x1="10" y1="-46" x2="10" y2="-72" stroke="#3a6288" stroke-width="2"/><circle cx="10" cy="-75" r="4" fill="#ffd97a"/><g transform="translate(55,-28)"><circle r="12" fill="none" stroke="#fff" stroke-width="6"/><circle r="12" fill="none" stroke="#f28c38" stroke-width="6" stroke-dasharray="9.4 9.4"/></g></g>'
+};
+var BOATNAME = {tall:'سفينة شراعية كبيرة', yacht:'يخت شراعي للرحلات الطويلة', wood:'قارب خشبي تبنيه بإيدك', speed:'قارب سريع', kayak:'كاياك', dhow:'سفينة داو تقليدية', cat:'كاتاماران (قارب بهيكلين)', rescue:'قارب إنقاذ'};
+
+/* ======== النتائج الـ16 ======== */
+var R = {
+  ENTJ:{role:'القبطان',boat:'tall',d:'أنت القائد اللي يشوف الطريق قبل غيره. تحب تمسك الدفة، وتوزّع المهام، وتاخذ القرار الصعب وقت العاصفة بدون تردد. الطاقم يثق فيك لأنك واضح وحازم وعندك خطة دايمًا.',s:['قيادة','حسم القرار','تخطيط بعيد المدى','ثقة'],t:'خل لطاقمك مساحة يقترحون؛ أحيانًا أفضل فكرة تجي من آخر واحد في السفينة.'},
+  ESTJ:{role:'ربّان السفينة التجارية',boat:'tall',d:'تحب النظام والمواعيد، والسفينة عندك تمشي مثل الساعة. كل حبل في مكانه وكل شخص يعرف دوره. أنت الشخص اللي يوصّل الحمولة بالوقت مهما صار.',s:['تنظيم','التزام','مسؤولية','قيادة عملية'],t:'الريح ما تقرأ الجدول! خل في خطتك مساحة للمفاجآت.'},
+  INTJ:{role:'الملّاح الاستراتيجي',boat:'yacht',d:'أنت العقل اللي يرسم الطريق على الخريطة. تحسب التيارات والرياح وتتوقع المشاكل قبل ما تصير. تفضّل تشتغل بهدوء، لكن بدونك السفينة تضيع.',s:['تخطيط','تحليل','استقلالية','رؤية'],t:'شارك خطتك مع الطاقم بدري؛ الناس تتبع اللي تفهمه.'},
+  INFJ:{role:'ملّاح النجوم',boat:'yacht',d:'تقرأ البحر والناس بنفس العمق. تحس بالعاصفة قبل ما تجي، وتعرف وش يحتاج كل واحد في الطاقم بدون ما يتكلم. هادئ من برا، وعميق جدًا من جوا.',s:['حدس','حكمة','تعاطف','بُعد نظر'],t:'لا تشيل هم الكل لحالك؛ حتى الملّاح يحتاج يرتاح.'},
+  INTP:{role:'مصمم القوارب',boat:'wood',d:'تحب تفهم كيف يشتغل كل شي: ليش القارب يطفو، وكيف الشراع يمسك الريح. تقدر تقضي أسابيع تصمم قاربك بنفسك، وكل لوح فيه له سبب.',s:['تفكير منطقي','إبداع','فضول','حل المشكلات'],t:'التصميم المثالي حلو، بس جرّبه في الماء! أفضل تعلم يجي من التجربة.'},
+  ISTP:{role:'مهندس المحركات',boat:'wood',d:'إذا تعطل شي في السفينة، الكل يناديك. هادئ وعملي، وتفهم الآلات بيدك قبل الكتيّب. في الأزمات أعصابك باردة وحلولك سريعة.',s:['مهارة يدوية','هدوء تحت الضغط','عملية','سرعة تصرف'],t:'علّم غيرك شوي من أسرارك؛ ما تقدر تكون في غرفة المحرك 24 ساعة.'},
+  ENTP:{role:'المستكشف المغامر',boat:'speed',d:'أنت أول من يقول «خلنا نشوف وش ورا الجزيرة!». تحب الأفكار الجديدة والطرق اللي ما أحد جربها، وتقدر تقنع الطاقم كله يلحقك في مغامرة.',s:['مغامرة','أفكار جديدة','إقناع','سرعة بديهة'],t:'شيك الوقود قبل ما تنطلق للاكتشاف الجاي 😉'},
+  ESTP:{role:'المنقذ البحري',boat:'speed',d:'سريع الحركة وتحب الأكشن. وقت الخطر أنت أول من يقفز ويتصرف. تعيش اللحظة، وتعرف تقرأ الموقف وتتحرك قبل الكل.',s:['شجاعة','سرعة تصرف','حيوية','واقعية'],t:'السرعة نعمة، بس خذ ثانية تفكر قبل القفزة الجاية.'},
+  INFP:{role:'البحّار الحالم',boat:'kayak',d:'البحر عندك مو مجرد ماء؛ هو مكان للتفكير والأحلام. تحب الرحلات الهادئة لحالك، وتكتب عن الغروب، وتشوف الجمال في أبسط موجة.',s:['خيال','حساسية','إخلاص','إبداع'],t:'شارك أحلامك مع الطاقم؛ يمكن تكون هي الرحلة الجاية للجميع.'},
+  ISFP:{role:'مصوّر البحر',boat:'kayak',d:'عينك تلتقط اللحظات اللي الكل يفوّتها: ضوء الشمس على الشراع، أو الدلافين وقت الفجر. هادئ ولطيف، وتحب تعيش البحر بكل حواسك.',s:['حس فني','هدوء','لطف','عفوية'],t:'صورك تستاهل يشوفها العالم؛ لا تخبيها في الجوال.'},
+  ENFJ:{role:'الضابط الأول',boat:'dhow',d:'أنت قلب الطاقم والقائد الثاني بعد القبطان. تجمع الناس وتحمّسهم وتخلي كل واحد يحس إنه مهم. السفينة اللي أنت فيها طاقمها متماسك دايمًا.',s:['إلهام','تواصل','قيادة بالقلب','تنظيم الفريق'],t:'اهتمامك بالكل جميل؛ لا تنسى نفسك من القائمة.'},
+  ESFJ:{role:'مسؤول راحة الطاقم',boat:'dhow',d:'أنت اللي يتأكد إن الكل أكل وارتاح وما أحد زعلان. تخلي السفينة بيت دافي في وسط البحر، وتحفظ مناسبات كل واحد في الطاقم.',s:['كرم','اهتمام','تعاون','ترتيب'],t:'مو لازم ترضي الكل كل مرة؛ قول «لا» أحيانًا عادي.'},
+  ENFP:{role:'مرشد الرحلات البحرية',boat:'cat',d:'طاقتك معدية! تحوّل أي رحلة لمغامرة مليانة ضحك وقصص. تحب الناس والأماكن الجديدة، وتقدر تخلي حتى أكثر شخص خايف يستمتع بالبحر.',s:['حماس','إبداع','اجتماعية','تفاؤل'],t:'كمّل المشروع قبل ما تبدأ الفكرة الجاية 😄'},
+  ESFP:{role:'روح الرحلة',boat:'cat',d:'وين ما تكون، الجو يحلو. تحب الموسيقى على السطح والسباحة والضحك، وتعرف تخلي الطاقم ينسى التعب. أنت ذكرى الرحلة الحلوة.',s:['مرح','عفوية','طاقة','قرب من الناس'],t:'خطة بسيطة ما تقتل المتعة… بالعكس تخليها تطول.'},
+  ISTJ:{role:'ضابط السلامة',boat:'rescue',d:'أنت صمام الأمان في السفينة. تراجع كل قائمة، وتتأكد من كل سترة نجاة، وما تنسى شي. الطاقم ينام مرتاح لأنهم يعرفون إنك موجود.',s:['دقة','موثوقية','انضباط','صبر'],t:'مو كل تغيير خطر؛ أحيانًا الطريق الجديد أفضل.'},
+  ISFJ:{role:'طبيب السفينة',boat:'rescue',d:'هادئ وحنون، وتلاحظ لو أحد تعبان قبل ما يقول. تهتم بالتفاصيل الصغيرة اللي تفرق في راحة الكل، وتكون أول من يمد يده للمساعدة.',s:['رعاية','انتباه للتفاصيل','وفاء','هدوء'],t:'اطلب المساعدة لما تحتاجها؛ حتى الطبيب يحتاج أحد يهتم فيه.'}
+};
+var AX = [['E','I','اجتماعي','هادئ'],['S','N','واقعي','حالم'],['T','F','منطقي','عاطفي'],['J','P','منظّم','مرن']];
+
+/* ======== المنطق ======== */
+var $ = function(id){ return document.getElementById(id); };
+var ans = [], cur = 0;
+var BASE = location.href.split('?')[0].split('#')[0];
+
+function show(id){ ['start','quiz','result'].forEach(function(x){ $(x).classList.toggle('qz-hidden', x!==id); }); window.scrollTo({top: document.querySelector('header').offsetTop - 10, behavior:'smooth'}); }
+
+function renderQ(){
+  var q = Q[cur];
+  $('count').textContent = 'السؤال ' + (cur+1) + ' من ' + Q.length;
+  $('bar').style.width = (cur/Q.length*100) + '%';
+  $('back').disabled = cur === 0;
+  var h = '<div class="qz-fade"><div class="qz-scene">'+ICON[q.i]+'</div><div class="qz-q">'+q.q+'</div><div class="qz-opts">';
+  q.a.forEach(function(t,j){ h += '<button class="qz-opt'+(ans[cur]===j?' sel':'')+'" data-j="'+j+'"><b>'+(j?'ب':'أ')+'</b><span>'+t+'</span></button>'; });
+  $('qbox').innerHTML = h + '</div></div>';
+  Array.prototype.forEach.call($('qbox').querySelectorAll('.qz-opt'), function(b){
+    b.onclick = function(){
+      ans[cur] = +b.getAttribute('data-j'); b.classList.add('sel');
+      setTimeout(function(){ if(cur < Q.length-1){ cur++; renderQ(); } else { finish(); } }, 220);
+    };
+  });
+}
+
+function compute(){
+  var sc = {E:0,I:0,S:0,N:0,T:0,F:0,J:0,P:0};
+  Q.forEach(function(q,i){ sc[q.k[ans[i]]]++; });
+  var code = AX.map(function(a){ return sc[a[0]] >= sc[a[1]] ? a[0] : a[1]; }).join('');
+  return {code:code, sc:sc};
+}
+
+function captainScore(sc){
+  // قيادة (E) + حسم (T) + تنظيم (J) + واقعية (S)، من 3 أسئلة لكل محور
+  var raw = sc.E*0.9 + sc.T*1.1 + sc.J*1.2 + sc.S*0.8;   // أقصى = 12
+  return Math.round(35 + raw/12*63);                      // من 35% إلى 98%
+}
+
+function capText(p){
+  if(p>=85) return 'وُلدت لتمسك الدفة! عندك كل صفات القبطان: الحسم والتنظيم والقدرة على قيادة الطاقم.';
+  if(p>=70) return 'تنفع قبطان بامتياز. شوية خبرة في البحر وتكون جاهز تقود رحلتك الخاصة.';
+  if(p>=55) return 'عندك أساس قوي للقيادة، وتلمع أكثر لما تقود مع شريك يكمّل نقاط قوتك.';
+  return 'القيادة مو أول شي يناسبك… لكن أي قبطان ناجح يحتاج شخص مثلك جنبه. دورك في الطاقم ما يتعوض!';
+}
+
+function renderResult(code, sc, shared){
+  var r = R[code]; if(!r) return false;
+  var cap = sc ? captainScore(sc) : null;
+  var h = '';
+  if(shared) h += '<div class="qz-shared-note">هذي نتيجة شاركها معك أحد — تبي تعرف نتيجتك أنت؟ 👇</div>';
+  h += '<div class="qz-res-img"><svg viewBox="0 0 300 170" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="rbg" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#e3effa"/><stop offset="100%" stop-color="#b8d0e8"/></linearGradient></defs><rect width="300" height="170" fill="url(#rbg)"/>'+BOAT[r.boat]+'</svg></div>';
+  h += '<div class="qz-type"><div class="code">'+code+'</div><div class="role">'+r.role+'</div><div class="boat">قاربك: '+BOATNAME[r.boat]+'</div></div>';
+  h += '<p class="qz-desc">'+r.d+'</p>';
+  h += '<div class="qz-h">نقاط قوتك على السفينة</div><ul class="qz-strengths">'+r.s.map(function(x){return '<li>'+x+'</li>';}).join('')+'</ul>';
+  if(sc){
+    h += '<div class="qz-h">تفاصيل شخصيتك</div><div class="qz-axis">';
+    AX.forEach(function(a){ var p = Math.round(sc[a[0]]/3*100);
+      h += '<div class="row"><span><b>'+a[0]+'</b> '+a[2]+'</span><div class="track"><i style="width:'+p+'%"></i></div><span>'+a[3]+' <b>'+a[1]+'</b></span></div>'; });
+    h += '</div>';
+    h += '<div class="qz-cap"><div class="t"><span>هل تنفع تكون قبطان؟</span><span>'+cap+'%</span></div><div class="track"><i id="capbar"></i></div><p>'+capText(cap)+'</p></div>';
+  }
+  h += '<div class="qz-tip"><strong>نصيحة البحر لك:</strong> '+r.t+'</div>';
+  h += '<div class="qz-share"><div class="qz-h" style="margin-top:0">شارك نتيجتك وتحدّى أصحابك</div><div class="row">'
+    + '<button class="qz-sbtn cp" id="shareNative"><svg viewBox="0 0 24 24"><path d="M18 16a3 3 0 0 0-2.4 1.2l-6.7-3.4a3 3 0 0 0 0-1.6l6.7-3.4A3 3 0 1 0 15 7a3 3 0 0 0 .1.8L8.4 11.2a3 3 0 1 0 0 1.6l6.7 3.4A3 3 0 1 0 18 16z"/></svg>مشاركة</button>'
+    + '<a class="qz-sbtn wa" id="shareWa" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l2 1c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg>واتساب</a>'
+    + '<a class="qz-sbtn x" id="shareX" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M17.8 3h3.1l-6.8 7.7L22 21h-6.2l-4.9-6.3L5.3 21H2.2l7.2-8.3L2 3h6.3l4.4 5.8L17.8 3zm-1.1 16.2h1.7L7.4 4.7H5.6l11.1 14.5z"/></svg>إكس</a>'
+    + '<button class="qz-sbtn cp" id="shareCopy"><svg viewBox="0 0 24 24"><path d="M16 1H6a2 2 0 0 0-2 2v12h2V3h10V1zm3 4H10a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h9a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2zm0 16H10V7h9v14z"/></svg>نسخ الرابط</button>'
+    + '</div></div>';
+  h += '<div class="qz-actions">' + (shared ? '<button class="qz-btn" id="again">ابدأ الاختبار ←</button>' : '<button class="qz-btn ghost" id="again">↻ أعد الاختبار</button>') + '<a class="qz-btn ghost" href="blog.html" style="text-decoration:none">اقرأ المدونة</a></div>';
+  $('result').innerHTML = h;
+  show('result');
+  if(cap!==null) setTimeout(function(){ var b=$('capbar'); if(b) b.style.width = cap+'%'; }, 150);
+
+  var url = BASE + '?r=' + code + (cap!==null ? '&c=' + cap : '');
+  var msg = 'طلعت ' + r.role + ' (' + code + ') في اختبار «أي بحّار أنت؟» 🌊⛵' + (cap!==null ? ' وصلاحيتي كقبطان ' + cap + '%!' : '') + ' جرّب وشوف وش دورك في الطاقم:';
+  $('shareWa').href = 'https://wa.me/?text=' + encodeURIComponent(msg + ' ' + url);
+  $('shareX').href = 'https://twitter.com/intent/tweet?text=' + encodeURIComponent(msg) + '&url=' + encodeURIComponent(url);
+  $('shareCopy').onclick = function(){ copy(msg + ' ' + url); };
+  var nb = $('shareNative');
+  if(navigator.share){ nb.onclick = function(){ navigator.share({title:'أي بحّار أنت؟', text:msg, url:url}).catch(function(){}); }; }
+  else { nb.style.display = 'none'; }
+  $('again').onclick = function(){ ans = []; cur = 0; history.replaceState(null,'',BASE); show('quiz'); renderQ(); };
+  if(!shared) history.replaceState(null,'',url);
+  return true;
+}
+
+function copy(t){
+  var done = function(){ var el=$('toast'); el.classList.add('on'); setTimeout(function(){ el.classList.remove('on'); }, 1800); };
+  if(navigator.clipboard && navigator.clipboard.writeText){ navigator.clipboard.writeText(t).then(done, fallback); } else fallback();
+  function fallback(){ var ta=document.createElement('textarea'); ta.value=t; document.body.appendChild(ta); ta.select(); try{ document.execCommand('copy'); done(); }catch(e){} document.body.removeChild(ta); }
+}
+
+function finish(){
+  $('bar').style.width = '100%';
+  var res = compute();
+  setTimeout(function(){ renderResult(res.code, res.sc, false); }, 250);
+}
+
+$('go').onclick = function(){ show('quiz'); renderQ(); };
+$('back').onclick = function(){ if(cur>0){ cur--; renderQ(); } };
+
+// فتح نتيجة مشاركة من رابط
+var m = location.search.match(/[?&]r=([EI][SN][TF][JP])/);
+if(m){
+  var c = location.search.match(/[?&]c=(\d{1,3})/);
+  var ok = renderResult(m[1], null, true);
+  if(ok && c){ /* عرض نسبة القبطان المشتركة */
+    var p = Math.min(98, +c[1]);
+    var box = document.createElement('div'); box.className='qz-cap';
+    box.innerHTML = '<div class="t"><span>صلاحيته كقبطان</span><span>'+p+'%</span></div><div class="track"><i style="width:'+p+'%"></i></div>';
+    var tip = document.querySelector('#result .qz-tip'); tip.parentNode.insertBefore(box, tip);
+  }
+}
+})();
+</script>
+</body>
+</html>
