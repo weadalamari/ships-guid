@@ -1,20 +1,60 @@
 /* ===== المدونة ===== */
-.blog-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(260px,1fr)); gap:16px; }
-.blog-card { display:flex; flex-direction:column; text-decoration:none; background:rgba(255,255,255,0.7);
-  border:1px solid rgba(160,190,220,0.5); border-radius:16px; overflow:hidden; backdrop-filter:blur(6px);
+.container.wide { max-width:1000px; }
+.meta { font-size:.82rem; color:#6f8fb0; }
+.meta b { color:#2a5486; font-weight:700; }
+.more { color:#2a5486; font-weight:700; font-size:.9rem; margin-top:auto; padding-top:8px; }
+.img-badge { position:absolute; left:12px; bottom:12px; width:40px; height:40px; border-radius:11px;
+  background:rgba(255,255,255,0.55); backdrop-filter:blur(4px); border:1px solid rgba(255,255,255,0.7);
+  display:flex; align-items:center; justify-content:center; box-shadow:0 2px 8px rgba(30,61,96,0.15); }
+.img-badge svg, .s-icon svg, .s-badge svg { width:22px; height:22px; stroke:#1e4a78; stroke-width:1.7; fill:none; stroke-linecap:round; stroke-linejoin:round; }
+
+/* مميزة */
+.feat-card { display:grid; grid-template-columns:1.15fr 1fr; text-decoration:none; background:rgba(255,255,255,0.72);
+  border:1px solid rgba(160,190,220,0.5); border-radius:20px; overflow:hidden; margin-bottom:22px;
+  box-shadow:0 6px 24px rgba(80,120,170,0.12); transition:transform .25s, box-shadow .25s; }
+.feat-card:hover { transform:translateY(-3px); box-shadow:0 12px 30px rgba(80,120,170,0.2); }
+.feat-img { position:relative; display:block; min-height:270px; }
+.feat-img > svg { position:absolute; inset:0; width:100%; height:100%; display:block; }
+.feat-tag { position:absolute; top:14px; right:14px; background:#6f95bd; color:#fff; font-size:.78rem; padding:4px 12px; border-radius:20px; }
+.feat-body { padding:26px 28px; display:flex; flex-direction:column; gap:8px; justify-content:center; }
+.feat-body h3 { font-family:'Aref Ruqaa',serif; color:#1e3d60; font-size:1.55rem; line-height:1.5; }
+.feat-body p { color:#3a5a7d; font-size:.95rem; line-height:1.9; }
+
+/* الشبكة */
+.b-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:20px; }
+.b-card { display:flex; flex-direction:column; text-decoration:none; background:rgba(255,255,255,0.72);
+  border:1px solid rgba(160,190,220,0.45); border-radius:18px; overflow:hidden;
   box-shadow:0 3px 14px rgba(80,120,170,0.08); transition:transform .25s, box-shadow .25s; }
-.blog-card:hover { transform:translateY(-4px); box-shadow:0 10px 26px rgba(80,120,170,0.18); }
-.blog-card .thumb { display:block; border-bottom:1px solid rgba(160,190,220,0.5); }
-.blog-card .thumb svg { width:100%; height:auto; display:block; }
-.blog-card .body { padding:14px 16px 16px; display:flex; flex-direction:column; gap:4px; flex:1; }
-.post-meta { color:#6f95bd; font-size:.8rem; font-style:italic; }
-.post-num { display:inline-block; min-width:26px; height:26px; line-height:26px; text-align:center; border-radius:50%;
-  background:#6f95bd; color:#fff; font-size:.8rem; margin-left:8px; }
-.blog-card h3 { font-family:'Aref Ruqaa',serif; color:#1e4a78; font-size:1.05rem; }
-.blog-card p { color:#3a5a7d; font-size:.88rem; line-height:1.8; flex:1; }
-.blog-card .more { color:#3a6288; font-size:.85rem; margin-top:4px; }
+.b-card:hover { transform:translateY(-4px); box-shadow:0 12px 28px rgba(80,120,170,0.18); }
+.b-img { position:relative; display:block; border-radius:18px 18px 0 0; overflow:hidden; }
+.b-img > svg { width:100%; height:auto; display:block; transition:transform .5s; }
+.b-card:hover .b-img > svg { transform:scale(1.05); }
+.b-body { padding:16px 18px 18px; display:flex; flex-direction:column; gap:6px; flex:1; }
+.b-body h3 { font-family:'Aref Ruqaa',serif; color:#1e3d60; font-size:1.1rem; line-height:1.6; }
+
+/* قريباً */
+.sec-title { display:flex; align-items:center; justify-content:center; gap:16px; margin:46px 0 22px; }
+.sec-title h2 { margin:0; padding:0; border:none; font-size:1.4rem; }
+.sec-title h2::before { display:none; }
+.sec-title span { width:90px; height:2px; border-radius:2px; background:linear-gradient(90deg,transparent,#6f95bd); }
+.sec-title span:last-child { background:linear-gradient(90deg,#6f95bd,transparent); }
+.s-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:20px; }
+.s-card { display:flex; flex-direction:column; background:rgba(255,255,255,0.45); border:2px dashed rgba(111,149,189,0.45);
+  border-radius:18px; overflow:hidden; }
+.s-img { position:relative; display:block; }
+.s-img > svg { width:100%; height:auto; display:block; opacity:.45; filter:saturate(.5); }
+.s-badge { position:absolute; top:12px; right:12px; display:flex; align-items:center; gap:5px; background:#f6e7b8;
+  color:#6b5520; font-size:.8rem; font-weight:700; padding:3px 12px; border-radius:20px; }
+.s-badge svg { width:15px; height:15px; stroke:#6b5520; }
+.s-icon { position:absolute; top:50%; left:50%; transform:translate(-50%,-50%); width:62px; height:62px; border-radius:16px;
+  background:rgba(255,255,255,0.85); display:flex; align-items:center; justify-content:center; box-shadow:0 4px 14px rgba(30,61,96,0.12); }
+.s-icon svg { width:30px; height:30px; stroke:#3a6288; }
+.s-card h3 { color:#4d6a8a; }
+
 .lang-note { text-align:center; background:rgba(255,255,255,0.6); border-radius:12px; padding:10px; color:#3a6288; margin-bottom:14px; direction:ltr; }
 
+/* صفحة المقالة */
+.post-meta { color:#6f95bd; font-size:.8rem; font-style:italic; }
 article.post { background:rgba(255,255,255,0.72); border:1px solid rgba(160,190,220,0.5); border-right:4px solid #6f95bd;
   border-radius:16px; padding:24px 28px; backdrop-filter:blur(6px); box-shadow:0 3px 14px rgba(80,120,170,0.08); }
 article.post p { color:#2f5279; font-size:1rem; margin-bottom:12px; }
@@ -29,4 +69,6 @@ article.post table { margin:10px 0 14px; }
 .post-nav a:hover { background:rgba(111,149,189,0.2); }
 .post-nav a small { display:block; color:#6f95bd; font-size:.75rem; }
 .post-nav .center { flex:0 0 auto; min-width:auto; text-align:center; }
-@media (max-width:600px){ article.post{ padding:18px; } }
+
+@media (max-width:860px){ .b-grid,.s-grid{ grid-template-columns:repeat(2,1fr); } .feat-card{ grid-template-columns:1fr; } .feat-img{ min-height:220px; } }
+@media (max-width:560px){ .b-grid,.s-grid{ grid-template-columns:1fr; } .feat-body{ padding:18px; } .feat-body h3{ font-size:1.3rem; } article.post{ padding:18px; } }
