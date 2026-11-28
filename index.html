@@ -51,6 +51,15 @@
   .main-card p { color:#4a6a8c; font-size:0.9rem; line-height:1.85; margin-bottom:12px; }
   .main-link { font-family:'Aref Ruqaa',serif; color:#3a6288; font-size:0.88rem; font-weight:700; display:inline-flex; align-items:center; gap:6px; transition:gap .35s; }
   .main-card:hover .main-link { gap:14px; }
+  .main-card.main-wide { grid-column:1 / -1; display:flex; align-items:center; gap:22px; padding:22px 26px; background:linear-gradient(90deg,rgba(255,255,255,0.78),rgba(219,233,247,0.78)); }
+  .main-wide .main-icon { flex-shrink:0; margin-bottom:0; width:70px; height:70px; }
+  .main-wide .main-icon svg { width:38px; height:38px; }
+  .main-wide .wide-body { flex:1; }
+  .main-wide h4 { font-size:1.3rem; margin-bottom:4px; }
+  .main-wide p { margin-bottom:0; }
+  .main-wide .main-link { flex-shrink:0; background:#6f95bd; color:#fff; padding:9px 20px; border-radius:24px; }
+  .main-wide:hover .main-link { background:#3a6288; }
+  @media (max-width:700px) { .main-card.main-wide { flex-direction:column; align-items:flex-start; gap:12px; } }
   .facts-grid { max-width:900px; margin:0 auto; padding:0 10px; display:grid; grid-template-columns:repeat(auto-fill,minmax(220px,1fr)); gap:14px; }
   .fact-card { background:rgba(255,255,255,0.6); border:1px solid rgba(160,190,220,0.5); border-radius:16px; padding:22px 18px; text-align:center; backdrop-filter:blur(6px); transition:transform .3s,box-shadow .3s; }
   .fact-card:hover { transform:translateY(-4px); box-shadow:0 10px 28px rgba(80,120,170,0.15); }
@@ -318,10 +327,12 @@
     <p data-i18n="idx_c_gloss_p">قاموس كامل بالعربي والإنجليزي مع بحث فوري داخل المصطلحات.</p>
     <span class="main-link" data-i18n="idx_link">تصفح القسم ←</span>
   </a>
-  <a href="blog.html" class="main-card">
+  <a href="blog.html" class="main-card main-wide">
     <div class="main-icon"><svg viewBox="0 0 24 24"><path d="M4 4h12l4 4v12H4z"/><line x1="8" y1="10" x2="16" y2="10"/><line x1="8" y1="14" x2="16" y2="14"/><line x1="8" y1="18" x2="13" y2="18"/></svg></div>
-    <h4 data-i18n="idx_c_blog_h">مدونة البحر</h4>
-    <p data-i18n="idx_c_blog_p">10 مقالات عن السلامة، الرياح، المد، العقد، الملاحة وتاريخ سفن العرب.</p>
+    <div class="wide-body">
+      <h4 data-i18n="idx_c_blog_h">مدونة البحر</h4>
+      <p data-i18n="idx_c_blog_p">10 مقالات عن السلامة، الرياح، المد، العقد، الملاحة وتاريخ سفن العرب.</p>
+    </div>
     <span class="main-link" data-i18n="idx_link">تصفح القسم ←</span>
   </a>
 </div>
