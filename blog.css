@@ -33,11 +33,11 @@
 .b-body h3 { font-family:'Aref Ruqaa',serif; color:#1e3d60; font-size:1.1rem; line-height:1.6; }
 
 /* قريباً */
-.sec-title { display:flex; align-items:center; justify-content:center; gap:16px; margin:46px 0 22px; }
-.sec-title h2 { margin:0; padding:0; border:none; font-size:1.4rem; }
+.sec-title { display:flex; align-items:center; justify-content:center; gap:16px; margin:56px 0 30px; }
+.sec-title h2 { margin:0; padding:0; border:none; font-size:1.4rem; display:block; white-space:nowrap; line-height:1.6; }
 .sec-title h2::before { display:none; }
-.sec-title span { width:90px; height:2px; border-radius:2px; background:linear-gradient(90deg,transparent,#6f95bd); }
-.sec-title span:last-child { background:linear-gradient(90deg,#6f95bd,transparent); }
+.sec-title > span { flex:0 0 90px; width:90px; height:2px; border-radius:2px; background:linear-gradient(90deg,transparent,#6f95bd); }
+.sec-title > span:last-child { background:linear-gradient(90deg,#6f95bd,transparent); }
 .s-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:20px; }
 .s-card { display:flex; flex-direction:column; background:rgba(255,255,255,0.45); border:2px dashed rgba(111,149,189,0.45);
   border-radius:18px; overflow:hidden; }
