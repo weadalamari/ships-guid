@@ -14,27 +14,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
-<style>
-  .post-list { display:grid; grid-template-columns:repeat(auto-fill,minmax(260px,1fr)); gap:12px; margin-bottom:10px; }
-  .post-list .card-title-ar { font-size:1.02rem; }
-  .post-meta { color:#6f95bd; font-size:.8rem; font-style:italic; margin-bottom:6px; }
-  .post-num { display:inline-block; min-width:28px; height:28px; line-height:28px; text-align:center; border-radius:50%;
-              background:#6f95bd; color:#fff; font-size:.85rem; margin-left:8px; }
-  article.post {
-    background:rgba(255,255,255,0.7); border:1px solid rgba(160,190,220,0.5); border-right:4px solid #6f95bd;
-    border-radius:14px; padding:20px 24px; margin:18px 0; backdrop-filter:blur(6px);
-    box-shadow:0 3px 14px rgba(80,120,170,0.08); scroll-margin-top:20px;
-  }
-  article.post h2 { margin-top:0; }
-  article.post p { color:#2f5279; font-size:.95rem; margin-bottom:10px; }
-  article.post ul, article.post ol { margin:6px 22px 12px 0; color:#2f5279; font-size:.93rem; }
-  article.post li { margin-bottom:4px; }
-  article.post .tip { background:rgba(176,204,230,0.35); border-radius:10px; padding:10px 14px; font-size:.9rem; color:#1e3d60; }
-  article.post table { margin:8px 0 12px; }
-  .back-top { display:inline-block; margin-top:6px; font-size:.85rem; color:#3a6288; text-decoration:none; border-bottom:1px dotted #6f95bd; }
-  .lang-note { text-align:center; background:rgba(255,255,255,0.6); border-radius:12px; padding:10px; color:#3a6288; margin-bottom:14px; direction:ltr; }
-  @media (max-width:600px){ article.post{ padding:16px; } }
-</style>
+<link rel="stylesheet" href="blog.css">
 </head>
 <body>
 
@@ -88,190 +68,134 @@
 </header>
 
 <div class="container">
-
   <div class="lang-note" data-i18n-show="en,zh" data-i18n="blog_note">Blog posts are written in Arabic.</div>
-
-  <div class="post-list" id="top" dir="rtl">
-    <a class="card" href="#post-1"><div class="post-meta">مبتدئين · 4 دقائق</div><div class="card-title-ar"><span class="post-num">1</span>كيف تختار أول قارب لك؟</div><div class="card-desc">الأسئلة اللي لازم تجاوب عليها قبل ما تشتري أو تبني.</div></a>
-    <a class="card" href="#post-2"><div class="post-meta">سلامة · 4 دقائق</div><div class="card-title-ar"><span class="post-num">2</span>قائمة السلامة قبل كل رحلة</div><div class="card-desc">عشر نقاط تراجعها على الرصيف قبل ما تفك الحبل.</div></a>
-    <a class="card" href="#post-3"><div class="post-meta">طقس · 5 دقائق</div><div class="card-title-ar"><span class="post-num">3</span>اقرأ الريح: مقياس بوفورت</div><div class="card-desc">كيف تعرف قوة الريح من شكل البحر بدون أجهزة.</div></a>
-    <a class="card" href="#post-4"><div class="post-meta">طقس · 4 دقائق</div><div class="card-title-ar"><span class="post-num">4</span>المد والجزر ببساطة</div><div class="card-desc">ليش يرتفع البحر وينخفض، وكيف تقرأ جدول المد.</div></a>
-    <a class="card" href="#post-5"><div class="post-meta">مهارات · 5 دقائق</div><div class="card-title-ar"><span class="post-num">5</span>خمس عُقد يحتاجها كل بحّار</div><div class="card-desc">البولين، الكليت، الثمانية وغيرها — ومتى تستخدم كل وحدة.</div></a>
-    <a class="card" href="#post-6"><div class="post-meta">تاريخ · 5 دقائق</div><div class="card-title-ar"><span class="post-num">6</span>سفن العرب: من الداو إلى البوم</div><div class="card-desc">قصة السفن الخشبية اللي ربطت الخليج بالهند وشرق أفريقيا.</div></a>
-    <a class="card" href="#post-7"><div class="post-meta">صيانة · 4 دقائق</div><div class="card-title-ar"><span class="post-num">7</span>صيانة القارب الخشبي</div><div class="card-desc">روتين بسيط يحمي الخشب من الماء والشمس والتعفّن.</div></a>
-    <a class="card" href="#post-8"><div class="post-meta">ملاحة · 5 دقائق</div><div class="card-title-ar"><span class="post-num">8</span>الملاحة بالبوصلة والنجوم</div><div class="card-desc">إذا طفى الـ GPS، كيف ترجع للبر؟</div></a>
-    <a class="card" href="#post-9"><div class="post-meta">قوانين · 5 دقائق</div><div class="card-title-ar"><span class="post-num">9</span>قواعد الطريق في البحر</div><div class="card-desc">مين يعطي الطريق لمين؟ أساسيات تمنع التصادم.</div></a>
-    <a class="card" href="#post-10"><div class="post-meta">رحلات · 5 دقائق</div><div class="card-title-ar"><span class="post-num">10</span>الإبحار في الخليج والبحر الأحمر</div><div class="card-desc">الحرارة، الشعاب، والرياح الموسمية — وش تحتاج تعرف.</div></a>
+  <div class="blog-grid" dir="rtl">
+    <a class="blog-card" href="post1.html">
+      <span class="thumb"><svg viewBox="0 0 300 170" xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true"><defs><linearGradient id="cg1" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#e3effa"/><stop offset="100%" stop-color="#b8d0e8"/></linearGradient></defs><rect width="300" height="170" fill="url(#cg1)"/><path d="M0 140 Q25 132 50 140 T100 140 T150 140 T200 140 T250 140 T300 140 V170 H0 Z" fill="#7aa8d0" opacity=".55"/><path d="M0 152 Q25 145 50 152 T100 152 T150 152 T200 152 T250 152 T300 152 V170 H0 Z" fill="#5c87b5" opacity=".6"/>
+<g transform="translate(60,128)"><path d="M-35 0 Q0 10 35 0 Q0 -8 -35 0Z" fill="#e8a24a"/><ellipse cx="0" cy="-1" rx="8" ry="3" fill="#1e3d60" opacity=".5"/><line x1="-30" y1="-14" x2="30" y2="10" stroke="#5a3e1f" stroke-width="2"/></g>
+<g transform="translate(150,130)"><path d="M-30 -8 L30 -8 L22 6 L-22 6Z" fill="#8b6f4a"/><line x1="-10" y1="-8" x2="-25" y2="-22" stroke="#5a3e1f" stroke-width="2"/><line x1="10" y1="-8" x2="25" y2="-22" stroke="#5a3e1f" stroke-width="2"/></g>
+<g transform="translate(240,132)"><path d="M-30 -8 L30 -8 L22 6 L-22 6Z" fill="#8b6f4a"/><line x1="0" y1="-8" x2="0" y2="-75" stroke="#5a3e1f" stroke-width="2"/><path d="M2 -73 L2 -11 L32 -11Z" fill="#f5f0e0"/><path d="M-2 -62 L-2 -11 L-24 -11Z" fill="#dbe9f7"/></g>
+<g transform="translate(150,55)"><circle r="24" fill="#fff" opacity=".75" stroke="#6f95bd" stroke-width="2"/><text y="11" text-anchor="middle" font-size="32" font-family="serif" font-weight="700" fill="#3a6288">?</text></g></svg></span>
+      <span class="body">
+        <span class="post-meta">مبتدئين · 4 دقائق</span>
+        <h3><span class="post-num">1</span>كيف تختار أول قارب لك؟</h3>
+        <p>الأسئلة اللي لازم تجاوب عليها قبل ما تشتري أو تبني.</p>
+        <span class="more">اقرأ المقالة ←</span>
+      </span>
+    </a>
+    <a class="blog-card" href="post2.html">
+      <span class="thumb"><svg viewBox="0 0 300 170" xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true"><defs><linearGradient id="cg2" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#e3effa"/><stop offset="100%" stop-color="#b8d0e8"/></linearGradient></defs><rect width="300" height="170" fill="url(#cg2)"/><path d="M0 140 Q25 132 50 140 T100 140 T150 140 T200 140 T250 140 T300 140 V170 H0 Z" fill="#7aa8d0" opacity=".55"/><path d="M0 152 Q25 145 50 152 T100 152 T150 152 T200 152 T250 152 T300 152 V170 H0 Z" fill="#5c87b5" opacity=".6"/>
+<g transform="translate(110,78)"><path d="M-32 -45 L-12 -45 Q0 -30 12 -45 L32 -45 L38 45 L-38 45Z" fill="#f28c38" stroke="#c4621a" stroke-width="2"/><line x1="0" y1="-32" x2="0" y2="45" stroke="#c4621a" stroke-width="2"/><rect x="-36" y="-5" width="72" height="6" fill="#f5f0e0"/><rect x="-37" y="18" width="74" height="6" fill="#f5f0e0"/><circle cx="-6" cy="5" r="2" fill="#1e3d60"/><circle cx="-6" cy="28" r="2" fill="#1e3d60"/></g>
+<g transform="translate(205,82)"><circle r="38" fill="none" stroke="#fff" stroke-width="16"/><circle r="38" fill="none" stroke="#e05a4a" stroke-width="16" stroke-dasharray="30 29.7"/><circle r="47" fill="none" stroke="#3a6288" stroke-width="1.5" stroke-dasharray="3 4"/></g></svg></span>
+      <span class="body">
+        <span class="post-meta">سلامة · 4 دقائق</span>
+        <h3><span class="post-num">2</span>قائمة السلامة قبل كل رحلة</h3>
+        <p>عشر نقاط تراجعها على الرصيف قبل ما تفك الحبل.</p>
+        <span class="more">اقرأ المقالة ←</span>
+      </span>
+    </a>
+    <a class="blog-card" href="post3.html">
+      <span class="thumb"><svg viewBox="0 0 300 170" xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true"><defs><linearGradient id="cg3" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#e3effa"/><stop offset="100%" stop-color="#b8d0e8"/></linearGradient></defs><rect width="300" height="170" fill="url(#cg3)"/><path d="M0 135 Q15 122 30 135 T60 135 T90 135 T120 135 T150 135 T180 135 T210 135 T240 135 T270 135 T300 135 V170 H0Z" fill="#5c87b5" opacity=".75"/>
+<g fill="#fff"><path d="M24 127 q6 -6 12 0z"/><path d="M84 127 q6 -6 12 0z"/><path d="M144 127 q6 -6 12 0z"/><path d="M204 127 q6 -6 12 0z"/><path d="M264 127 q6 -6 12 0z"/></g>
+<g stroke="#3a6288" stroke-width="2.4" stroke-linecap="round" fill="none"><path d="M20 40 H120 q15 0 15 -12 q0 -12 -12 -12"/><path d="M20 62 H150 q14 0 14 12 q0 12 -12 12"/><path d="M40 84 H110"/></g>
+<g transform="translate(225,110)"><line x1="0" y1="0" x2="0" y2="-90" stroke="#5a3e1f" stroke-width="3"/><path d="M2 -88 Q25 -84 50 -88 Q35 -80 50 -70 Q25 -74 2 -70Z" fill="#e05a4a"/><text x="25" y="-40" text-anchor="middle" font-size="22" font-family="serif" font-weight="700" fill="#1e3d60" direction="ltr" unicode-bidi="embed">0–12</text></g></svg></span>
+      <span class="body">
+        <span class="post-meta">طقس · 5 دقائق</span>
+        <h3><span class="post-num">3</span>اقرأ الريح: مقياس بوفورت</h3>
+        <p>كيف تعرف قوة الريح من شكل البحر بدون أجهزة.</p>
+        <span class="more">اقرأ المقالة ←</span>
+      </span>
+    </a>
+    <a class="blog-card" href="post4.html">
+      <span class="thumb"><svg viewBox="0 0 300 170" xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true"><defs><linearGradient id="cg4" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#e3effa"/><stop offset="100%" stop-color="#b8d0e8"/></linearGradient></defs><rect width="300" height="170" fill="url(#cg4)"/><g transform="translate(55,45)"><circle r="22" fill="#f5f0e0" stroke="#d6cfb5" stroke-width="2"/><circle cx="-7" cy="-5" r="4" fill="#e2dbc2"/><circle cx="6" cy="7" r="3" fill="#e2dbc2"/></g>
+<path d="M85 45 Q120 40 150 60" stroke="#6f95bd" stroke-width="1.5" fill="none" stroke-dasharray="4 4"/>
+<rect x="0" y="95" width="300" height="75" fill="#7aa8d0" opacity=".35"/>
+<path d="M0 95 Q25 88 50 95 T100 95 T150 95 T200 95 T250 95 T300 95 V170 H0Z" fill="#5c87b5" opacity=".65"/>
+<path d="M0 120 Q25 114 50 120 T100 120 T150 120 T200 120 T250 120 T300 120" stroke="#fff" stroke-width="1.5" stroke-dasharray="5 4" fill="none"/>
+<g transform="translate(210,40)"><rect x="-6" y="0" width="12" height="125" fill="#f5f0e0" stroke="#8b6f4a" stroke-width="1.5"/><g stroke="#1e3d60" stroke-width="1.5"><line x1="-6" y1="20" x2="2" y2="20"/><line x1="-6" y1="40" x2="6" y2="40"/><line x1="-6" y1="60" x2="2" y2="60"/><line x1="-6" y1="80" x2="6" y2="80"/><line x1="-6" y1="100" x2="2" y2="100"/></g></g>
+<g fill="#3a6288"><path d="M250 60 l10 -14 l10 14z"/><path d="M250 105 l10 14 l10 -14z"/></g><line x1="260" y1="60" x2="260" y2="105" stroke="#3a6288" stroke-width="2"/></svg></span>
+      <span class="body">
+        <span class="post-meta">طقس · 4 دقائق</span>
+        <h3><span class="post-num">4</span>المد والجزر ببساطة</h3>
+        <p>ليش يرتفع البحر وينخفض، وكيف تقرأ جدول المد.</p>
+        <span class="more">اقرأ المقالة ←</span>
+      </span>
+    </a>
+    <a class="blog-card" href="post5.html">
+      <span class="thumb"><svg viewBox="0 0 300 170" xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true"><defs><linearGradient id="cg5" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#e3effa"/><stop offset="100%" stop-color="#b8d0e8"/></linearGradient></defs><rect width="300" height="170" fill="url(#cg5)"/><path d="M20 120 C60 120 80 60 120 60 C160 60 175 105 150 115 C125 125 105 95 130 80 C155 65 190 85 205 100 C220 115 250 110 280 70" stroke="#c9a36b" stroke-width="12" fill="none" stroke-linecap="round"/>
+<path d="M20 120 C60 120 80 60 120 60 C160 60 175 105 150 115 C125 125 105 95 130 80 C155 65 190 85 205 100 C220 115 250 110 280 70" stroke="#8b6f4a" stroke-width="12" fill="none" stroke-linecap="round" stroke-dasharray="3 6" opacity=".6"/>
+<g transform="translate(55,40)"><circle r="16" fill="#fff" opacity=".8" stroke="#6f95bd" stroke-width="1.5"/><text y="6" text-anchor="middle" font-size="16" font-family="serif" font-weight="700" fill="#3a6288">5</text></g></svg></span>
+      <span class="body">
+        <span class="post-meta">مهارات · 5 دقائق</span>
+        <h3><span class="post-num">5</span>خمس عُقد يحتاجها كل بحّار</h3>
+        <p>البولين، الكليت، الثمانية وغيرها — ومتى تستخدم كل وحدة.</p>
+        <span class="more">اقرأ المقالة ←</span>
+      </span>
+    </a>
+    <a class="blog-card" href="post6.html">
+      <span class="thumb"><svg viewBox="0 0 300 170" xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true"><defs><linearGradient id="cg6" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#e3effa"/><stop offset="100%" stop-color="#b8d0e8"/></linearGradient></defs><rect width="300" height="170" fill="url(#cg6)"/><path d="M0 140 Q25 132 50 140 T100 140 T150 140 T200 140 T250 140 T300 140 V170 H0 Z" fill="#7aa8d0" opacity=".55"/><path d="M0 152 Q25 145 50 152 T100 152 T150 152 T200 152 T250 152 T300 152 V170 H0 Z" fill="#5c87b5" opacity=".6"/>
+<g transform="translate(150,128)"><path d="M-95 -18 Q-60 -8 0 -8 Q60 -8 100 -32 L80 8 Q0 16 -75 8Z" fill="#8b6f4a" stroke="#5a3e1f" stroke-width="2"/><path d="M-70 -2 H75" stroke="#c9a36b" stroke-width="2"/><line x1="-10" y1="-10" x2="-15" y2="-105" stroke="#5a3e1f" stroke-width="3"/><path d="M-75 -40 L60 -115 Q25 -60 -8 -14 Q-45 -20 -75 -40Z" fill="#f3e6c6" stroke="#c9a36b" stroke-width="1.5"/><line x1="-75" y1="-40" x2="60" y2="-115" stroke="#5a3e1f" stroke-width="2"/><path d="M-15 -105 l12 4 l-12 4z" fill="#e05a4a"/></g>
+<circle cx="260" cy="30" r="14" fill="#ffd97a" opacity=".85"/></svg></span>
+      <span class="body">
+        <span class="post-meta">تاريخ · 5 دقائق</span>
+        <h3><span class="post-num">6</span>سفن العرب: من الداو إلى البوم</h3>
+        <p>قصة السفن الخشبية اللي ربطت الخليج بالهند وشرق أفريقيا.</p>
+        <span class="more">اقرأ المقالة ←</span>
+      </span>
+    </a>
+    <a class="blog-card" href="post7.html">
+      <span class="thumb"><svg viewBox="0 0 300 170" xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true"><defs><linearGradient id="cg7" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#e3effa"/><stop offset="100%" stop-color="#b8d0e8"/></linearGradient></defs><rect width="300" height="170" fill="url(#cg7)"/><rect x="40" y="135" width="220" height="8" rx="3" fill="#5a3e1f" opacity=".5"/>
+<g transform="translate(150,105)"><path d="M-95 -20 Q0 -55 95 -20 L80 22 Q0 32 -80 22Z" fill="#b5895a" stroke="#5a3e1f" stroke-width="2"/><g stroke="#5a3e1f" stroke-width="1.2" opacity=".6" fill="none"><path d="M-88 -5 Q0 -35 88 -5"/><path d="M-84 8 Q0 -18 84 8"/></g><path d="M-30 -32 Q10 -42 50 -30 L45 -18 Q8 -28 -26 -20Z" fill="#e8c98a" opacity=".9"/></g>
+<g transform="translate(70,52) rotate(-30)"><rect x="-5" y="0" width="10" height="40" rx="3" fill="#c94a4a"/><rect x="-9" y="-6" width="18" height="8" fill="#9aa6b2"/><rect x="-9" y="-24" width="18" height="18" rx="2" fill="#e8dcc0"/></g>
+<g transform="translate(240,45)"><rect x="-14" y="-18" width="28" height="36" rx="4" fill="#dbe9f7" stroke="#3a6288" stroke-width="2"/><rect x="-14" y="-6" width="28" height="12" fill="#6f95bd"/></g></svg></span>
+      <span class="body">
+        <span class="post-meta">صيانة · 4 دقائق</span>
+        <h3><span class="post-num">7</span>صيانة القارب الخشبي</h3>
+        <p>روتين بسيط يحمي الخشب من الماء والشمس والتعفّن.</p>
+        <span class="more">اقرأ المقالة ←</span>
+      </span>
+    </a>
+    <a class="blog-card" href="post8.html">
+      <span class="thumb"><svg viewBox="0 0 300 170" xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true"><defs><linearGradient id="cg8" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#e3effa"/><stop offset="100%" stop-color="#b8d0e8"/></linearGradient></defs><rect width="300" height="170" fill="url(#cg8)"/><g transform="translate(95,92)"><circle r="58" fill="#fff" opacity=".75" stroke="#3a6288" stroke-width="2.5"/><circle r="48" fill="none" stroke="#6f95bd" stroke-width="1" stroke-dasharray="2 4"/><path d="M0 -50 L9 0 L0 50 L-9 0Z" fill="#3a6288"/><path d="M0 -50 L9 0 L-9 0Z" fill="#e05a4a"/><path d="M-50 0 L0 -7 L50 0 L0 7Z" fill="#6f95bd" opacity=".6"/><text y="-60" dy="-4" text-anchor="middle" font-size="13" font-family="serif" font-weight="700" fill="#1e3d60">N</text></g>
+<g fill="#ffd97a" stroke="#3a6288" stroke-width=".8"><circle cx="190" cy="120" r="4"/><circle cx="210" cy="112" r="4"/><circle cx="228" cy="118" r="4"/><circle cx="245" cy="110" r="4"/><circle cx="250" cy="88" r="4"/><circle cx="272" cy="92" r="4"/><circle cx="268" cy="115" r="4"/></g>
+<path d="M190 120 L210 112 L228 118 L245 110 L250 88 L272 92 L268 115 L245 110" stroke="#3a6288" stroke-width="1" fill="none" opacity=".6"/>
+<path d="M272 92 L262 30" stroke="#3a6288" stroke-width="1" stroke-dasharray="3 3"/><g transform="translate(260,24)"><path d="M0 -10 L3 -3 L10 0 L3 3 L0 10 L-3 3 L-10 0 L-3 -3Z" fill="#ffd97a" stroke="#1e3d60" stroke-width="1"/></g></svg></span>
+      <span class="body">
+        <span class="post-meta">ملاحة · 5 دقائق</span>
+        <h3><span class="post-num">8</span>الملاحة بالبوصلة والنجوم</h3>
+        <p>إذا طفى الـ GPS، كيف ترجع للبر؟</p>
+        <span class="more">اقرأ المقالة ←</span>
+      </span>
+    </a>
+    <a class="blog-card" href="post9.html">
+      <span class="thumb"><svg viewBox="0 0 300 170" xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true"><defs><linearGradient id="cg9" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#e3effa"/><stop offset="100%" stop-color="#b8d0e8"/></linearGradient></defs><rect width="300" height="170" fill="url(#cg9)"/><path d="M0 140 Q25 132 50 140 T100 140 T150 140 T200 140 T250 140 T300 140 V170 H0 Z" fill="#7aa8d0" opacity=".55"/><path d="M0 152 Q25 145 50 152 T100 152 T150 152 T200 152 T250 152 T300 152 V170 H0 Z" fill="#5c87b5" opacity=".6"/>
+<g transform="translate(85,95) rotate(-15)"><path d="M-40 -8 L35 -8 L45 0 L35 8 L-40 8Z" fill="#f5f0e0" stroke="#3a6288" stroke-width="2"/><rect x="-20" y="-5" width="22" height="10" fill="#6f95bd"/><circle cx="40" cy="-9" r="4" fill="#3fae5a"/><circle cx="40" cy="9" r="4" fill="#e05a4a"/></g>
+<g transform="translate(215,70) rotate(70)"><path d="M-40 -8 L35 -8 L45 0 L35 8 L-40 8Z" fill="#f5f0e0" stroke="#3a6288" stroke-width="2"/><rect x="-20" y="-5" width="22" height="10" fill="#6f95bd"/><circle cx="40" cy="-9" r="4" fill="#3fae5a"/><circle cx="40" cy="9" r="4" fill="#e05a4a"/></g>
+<g stroke="#1e3d60" stroke-width="2" fill="none" stroke-dasharray="5 4"><path d="M135 82 Q160 75 170 100"/><path d="M228 115 Q215 130 195 128"/></g>
+<path d="M165 96 l5 6 l3 -8z" fill="#1e3d60"/></svg></span>
+      <span class="body">
+        <span class="post-meta">قوانين · 5 دقائق</span>
+        <h3><span class="post-num">9</span>قواعد الطريق في البحر</h3>
+        <p>مين يعطي الطريق لمين؟ أساسيات تمنع التصادم.</p>
+        <span class="more">اقرأ المقالة ←</span>
+      </span>
+    </a>
+    <a class="blog-card" href="post10.html">
+      <span class="thumb"><svg viewBox="0 0 300 170" xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true"><defs><linearGradient id="cg10" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#e3effa"/><stop offset="100%" stop-color="#b8d0e8"/></linearGradient></defs><rect width="300" height="170" fill="url(#cg10)"/><circle cx="240" cy="38" r="22" fill="#ffb347" opacity=".9"/><g stroke="#ffb347" stroke-width="2"><line x1="240" y1="5" x2="240" y2="11"/><line x1="207" y1="38" x2="213" y2="38"/><line x1="273" y1="38" x2="267" y2="38"/></g>
+<path d="M0 100 Q40 92 80 100 T160 100 T240 100 T300 100 V170 H0Z" fill="#4fb3c4" opacity=".55"/>
+<path d="M0 118 Q40 112 80 118 T160 118 T240 118 T300 118 V170 H0Z" fill="#2f8ca3" opacity=".6"/>
+<g transform="translate(60,165)"><path d="M0 0 C-4 -20 -18 -22 -16 -38 M0 0 C2 -18 10 -30 6 -44 M0 0 C6 -14 22 -18 20 -32" stroke="#f08a7a" stroke-width="5" stroke-linecap="round" fill="none"/></g>
+<g transform="translate(130,168)"><path d="M0 0 C-2 -15 -12 -20 -10 -30 M0 0 C4 -14 14 -16 14 -28" stroke="#ffb347" stroke-width="5" stroke-linecap="round" fill="none"/></g>
+<g transform="translate(190,150)" fill="#ffd97a"><path d="M0 0 q10 -6 20 0 q-10 6 -20 0z"/><path d="M20 0 l6 -5 v10z"/></g>
+<g transform="translate(40,98)"><path d="M0 0 Q4 -30 0 -60" stroke="#8b6f4a" stroke-width="5" fill="none"/><g fill="#3f8f5a"><path d="M0 -60 Q-20 -66 -32 -52 Q-16 -58 0 -60Z"/><path d="M0 -60 Q20 -68 34 -54 Q16 -60 0 -60Z"/><path d="M0 -60 Q-8 -80 -24 -82 Q-10 -72 0 -60Z"/><path d="M0 -60 Q10 -80 26 -80 Q12 -72 0 -60Z"/></g></g></svg></span>
+      <span class="body">
+        <span class="post-meta">رحلات · 5 دقائق</span>
+        <h3><span class="post-num">10</span>الإبحار في الخليج والبحر الأحمر</h3>
+        <p>الحرارة، الشعاب، والرياح الموسمية — وش تحتاج تعرف.</p>
+        <span class="more">اقرأ المقالة ←</span>
+      </span>
+    </a>
   </div>
-
-  <!-- 1 -->
-  <article dir="rtl" class="post" id="post-1">
-    <h2>كيف تختار أول قارب لك؟</h2>
-    <div class="post-meta">مبتدئين · 4 دقائق قراءة</div>
-    <p>أول قارب ما هو قرار شكل وبس، هو قرار استخدام. كثير من المبتدئين يشترون قارب أكبر من حاجتهم ثم يكتشفون إن صيانته وتخزينه ونقله أثقل من متعة الإبحار فيه. قبل ما تختار، جاوب على هذي الأسئلة:</p>
-    <ol>
-      <li><strong>وين بتبحر؟</strong> بحيرة هادئة أو خور محمي يختلف تمامًا عن البحر المفتوح.</li>
-      <li><strong>كم شخص معك؟</strong> عادة شخص إلى شخصين يكفيهم قارب صغير خفيف.</li>
-      <li><strong>شراع، مجاديف، ولا محرك؟</strong> الكاياك والقارب ذو المجاديف أسهل بداية، والشراع يعلّمك الريح، والمحرك يحتاج رخصة وصيانة.</li>
-      <li><strong>وين بتخزنه؟</strong> القارب اللي ينحمل على سطح السيارة أو مقطورة صغيرة يوفر عليك رسوم المرسى.</li>
-      <li><strong>كم ميزانيتك الحقيقية؟</strong> احسب السعر + المعدات + الصيانة السنوية، مو السعر بس.</li>
-    </ol>
-    <p>للمبتدئ، أنسب الخيارات غالبًا: الكاياك، القارب الخشبي الصغير ذو المجاديف (Dinghy)، أو قارب شراعي صغير بشراع واحد. كلها خفيفة وتسامح الأخطاء وتعلمك الأساسيات بسرعة.</p>
-    <div class="tip">نصيحة: جرّب قبل ما تشتري. استأجر قاربًا مشابهًا يومًا أو يومين، أو اطلب من صاحب القارب تجربة قصيرة.</div>
-    <a class="back-top" href="#top">↑ رجوع للقائمة</a>
-  </article>
-
-  <!-- 2 -->
-  <article dir="rtl" class="post" id="post-2">
-    <h2>قائمة السلامة قبل كل رحلة</h2>
-    <div class="post-meta">سلامة · 4 دقائق قراءة</div>
-    <p>البحر ما يعطي إنذار ثاني. أغلب الحوادث البحرية الصغيرة سببها شي كان ممكن ينتبه له الشخص على الرصيف. هذي قائمة سريعة تراجعها كل مرة:</p>
-    <ul>
-      <li>سترة نجاة لكل شخص — ولبسها مو بس وجودها في القارب.</li>
-      <li>تشييك نشرة الطقس والرياح والمد لنفس اليوم ولوقت الرجوع.</li>
-      <li>إبلاغ شخص على البر بخط سيرك ووقت رجوعك المتوقع.</li>
-      <li>هاتف مشحون داخل كيس مقاوم للماء، والأفضل جهاز لاسلكي بحري VHF.</li>
-      <li>ماء شرب كافٍ وواقي شمس وغطاء رأس.</li>
-      <li>أداة نزح الماء (دلو أو مضخة) وحبل احتياطي.</li>
-      <li>صفارة أو بوق للإشارة، ومصباح إذا ممكن ترجع وقت الغروب.</li>
-      <li>تشييك الوقود والمحرك (إن وُجد) والمجاديف الاحتياطية.</li>
-      <li>حقيبة إسعافات أولية صغيرة.</li>
-      <li>معرفة أقرب مكان آمن ترجع له لو تغير الجو.</li>
-    </ul>
-    <div class="tip">القاعدة الذهبية: إذا ترددت إنك تطلع، لا تطلع. البحر باقي لبكرة.</div>
-    <a class="back-top" href="#top">↑ رجوع للقائمة</a>
-  </article>
-
-  <!-- 3 -->
-  <article dir="rtl" class="post" id="post-3">
-    <h2>اقرأ الريح: مقياس بوفورت</h2>
-    <div class="post-meta">طقس · 5 دقائق قراءة</div>
-    <p>في بداية القرن التاسع عشر وضع الأدميرال البريطاني فرانسيس بوفورت مقياسًا يصف قوة الريح من 0 إلى 12 بناءً على شكل البحر. الجميل فيه إنك تقدر تستخدمه بعينك بدون أي جهاز.</p>
-    <div class="table-wrap"><table>
-      <thead><tr><th>الدرجة</th><th>الوصف</th><th>السرعة (عقدة)</th><th>شكل البحر</th></tr></thead>
-      <tbody>
-        <tr><td>0</td><td>هادئ</td><td>أقل من 1</td><td>البحر مثل المراية</td></tr>
-        <tr><td>2</td><td>نسيم خفيف</td><td>4 – 6</td><td>تموجات صغيرة بدون تكسّر</td></tr>
-        <tr><td>3</td><td>نسيم لطيف</td><td>7 – 10</td><td>موجات صغيرة تبدأ قممها تتكسر</td></tr>
-        <tr><td>4</td><td>نسيم معتدل</td><td>11 – 16</td><td>زبد أبيض متفرق على القمم</td></tr>
-        <tr><td>5</td><td>نسيم منعش</td><td>17 – 21</td><td>موج متوسط وزبد أبيض كثير</td></tr>
-        <tr><td>6</td><td>نسيم قوي</td><td>22 – 27</td><td>موج كبير ورذاذ</td></tr>
-        <tr><td>8</td><td>عاصفة</td><td>34 – 40</td><td>موج عالٍ وزبد على شكل خطوط</td></tr>
-      </tbody>
-    </table></div>
-    <p>للقوارب الصغيرة والمبتدئين، الأفضل الإبحار في الدرجات من 1 إلى 3. من الدرجة 4 وفوق يصير البحر متعب، والدرجة 6 وما فوق غير مناسبة أبدًا للقوارب الصغيرة.</p>
-    <div class="tip">انتبه: أول ما تشوف "الخيول البيضاء" (الزبد الأبيض على قمم الموج) تنتشر حولك، معناه الريح وصلت تقريبًا للدرجة 4.</div>
-    <a class="back-top" href="#top">↑ رجوع للقائمة</a>
-  </article>
-
-  <!-- 4 -->
-  <article dir="rtl" class="post" id="post-4">
-    <h2>المد والجزر ببساطة</h2>
-    <div class="post-meta">طقس · 4 دقائق قراءة</div>
-    <p>المد والجزر هو ارتفاع وانخفاض منسوب البحر بشكل منتظم، وسببه الرئيسي جاذبية القمر ثم الشمس. في أغلب السواحل يصير مدّان وجزران تقريبًا كل يوم، والفرق بين كل مد والتالي حوالي 12 ساعة و25 دقيقة.</p>
-    <ul>
-      <li><strong>المد العالي (Spring tide):</strong> لما تكون الشمس والقمر على خط واحد (وقت البدر والمحاق) فيكون الفرق بين المد والجزر أكبر.</li>
-      <li><strong>المد المنخفض (Neap tide):</strong> لما يكون القمر في التربيع الأول أو الأخير فيكون الفرق أصغر.</li>
-    </ul>
-    <p>ليش يهمك؟ لأن المد يغيّر عمق الماء — مكان كان عميق الصبح ممكن يصير ضحل بعد الظهر ويعلق فيه قاربك. وكذلك تيارات المد قد تكون قوية في المضايق والأخوار، فتساعدك لو أبحرت معها وتتعبك لو أبحرت ضدها.</p>
-    <div class="tip">قبل الرحلة: شوف جدول المد لمنطقتك، واعرف وقت أدنى جزر، وخطط إنك ترجع والماء لسه كافي عند المرسى.</div>
-    <a class="back-top" href="#top">↑ رجوع للقائمة</a>
-  </article>
-
-  <!-- 5 -->
-  <article dir="rtl" class="post" id="post-5">
-    <h2>خمس عُقد يحتاجها كل بحّار</h2>
-    <div class="post-meta">مهارات · 5 دقائق قراءة</div>
-    <p>ما تحتاج تحفظ مئة عقدة. هذي الخمس تغطي أغلب احتياجاتك على القارب، وتدرّب عليها في البيت بحبل عادي لين تقدر تسويها وعيونك مغمضة.</p>
-    <ol>
-      <li><strong>البولين (Bowline):</strong> "ملكة العقد". تسوي حلقة ثابتة ما تنزلق ولا تنشد على نفسها، وسهلة الفك حتى بعد الشد. تستخدم لربط الحبل بحلقة أو عمود.</li>
-      <li><strong>عقدة الثمانية (Figure-eight):</strong> تنربط في نهاية الحبل عشان ما يطلع من البكرة أو الحلقة.</li>
-      <li><strong>عقدة الكليت (Cleat hitch):</strong> لتثبيت الحبل على الكليت (المربط المعدني) على القارب أو الرصيف.</li>
-      <li><strong>عقدة القرنفل (Clove hitch):</strong> سريعة لربط الحبل على عمود أو درابزين، مناسبة للربط المؤقت.</li>
-      <li><strong>العقدة المربعة (Reef knot):</strong> لربط حبلين بنفس السماكة، وتستخدم تقليديًا لطي الشراع (Reefing).</li>
-    </ol>
-    <div class="tip">ملاحظة: العقدة المربعة ما تصلح لربط حبلين تحت حمل ثقيل أو بسماكات مختلفة لأنها ممكن تنفك.</div>
-    <a class="back-top" href="#top">↑ رجوع للقائمة</a>
-  </article>
-
-  <!-- 6 -->
-  <article dir="rtl" class="post" id="post-6">
-    <h2>سفن العرب: من الداو إلى البوم</h2>
-    <div class="post-meta">تاريخ · 5 دقائق قراءة</div>
-    <p>قبل النفط بقرون، كان البحر هو طريق الرزق لأهل الخليج والجزيرة العربية. السفن الخشبية الشراعية كانت تبحر من موانئ الخليج وعُمان إلى الهند وشرق أفريقيا، مستفيدة من الرياح الموسمية اللي تهب باتجاه في الشتاء وبالاتجاه المعاكس في الصيف.</p>
-    <p>"الداو" اسم عام يطلقه الغرب على هذي السفن، لكن عند أهل البحر لها أسماء كثيرة حسب الشكل والاستخدام:</p>
-    <ul>
-      <li><strong>البوم:</strong> سفينة كبيرة بمقدمة مدببة ومؤخرة مدببة، استخدمت للتجارة والسفر الطويل.</li>
-      <li><strong>البغلة:</strong> من أكبر السفن التقليدية، مؤخرتها مربعة ومزخرفة.</li>
-      <li><strong>السنبوك:</strong> متوسط الحجم، استخدم للتجارة وصيد اللؤلؤ.</li>
-      <li><strong>الجالبوت:</strong> سفينة متوسطة اشتهرت في الغوص على اللؤلؤ.</li>
-    </ul>
-    <p>تميزت هذي السفن بالشراع المثلث (الشراع اللاتيني) اللي يسمح بالإبحار بزاوية قريبة من اتجاه الريح، وكانت ألواحها في الأصل تُخاط بحبال ليف النخيل وجوز الهند قبل ما ينتشر استخدام المسامير.</p>
-    <div class="tip">تقدر تشوف نماذج حقيقية من هذي السفن في المتاحف البحرية وورش بناء السفن التقليدية في الخليج وعُمان.</div>
-    <a class="back-top" href="#top">↑ رجوع للقائمة</a>
-  </article>
-
-  <!-- 7 -->
-  <article dir="rtl" class="post" id="post-7">
-    <h2>صيانة القارب الخشبي</h2>
-    <div class="post-meta">صيانة · 4 دقائق قراءة</div>
-    <p>الخشب مادة حية: يتمدد مع الرطوبة وينكمش مع الجفاف، وأكبر أعدائه الماء العذب الراكد والشمس القوية. صيانة بسيطة ومنتظمة تخلي قاربك يعيش سنين طويلة.</p>
-    <ul>
-      <li><strong>بعد كل رحلة:</strong> اغسله بماء عذب عشان تشيل الملح، ونشّفه، وافتحه للتهوية.</li>
-      <li><strong>كل شهر:</strong> افحص الطلاء والورنيش، أي خدش يوصل للخشب لازم ينسد بسرعة قبل ما يدخل الماء.</li>
-      <li><strong>تفقد المناطق الخطرة:</strong> أماكن تجمع الماء في القاع، وحول المسامير والوصلات. الخشب الطري أو الأسود علامة تعفّن.</li>
-      <li><strong>الحماية من الشمس:</strong> غطِّ القارب بغطاء مهوّى، لأن الأشعة فوق البنفسجية تكسر الورنيش وتشقق الخشب.</li>
-      <li><strong>كل سنة:</strong> صنفرة خفيفة وطبقة ورنيش أو إيبوكسي جديدة حسب نوع التشطيب.</li>
-    </ul>
-    <div class="tip">لا تخزن القارب وفيه ماء في القاع، وارفعه شوي عن الأرض عشان يتهوى من تحت.</div>
-    <a class="back-top" href="#top">↑ رجوع للقائمة</a>
-  </article>
-
-  <!-- 8 -->
-  <article dir="rtl" class="post" id="post-8">
-    <h2>الملاحة بالبوصلة والنجوم</h2>
-    <div class="post-meta">ملاحة · 5 دقائق قراءة</div>
-    <p>الـ GPS نعمة، لكن البطارية تخلص والأجهزة تخرب. البحّار الجيد يعرف يرجع للبر بأدوات بسيطة.</p>
-    <p><strong>البوصلة:</strong> تشير للشمال المغناطيسي، وهو يختلف قليلًا عن الشمال الجغرافي. هذا الفرق اسمه "الانحراف المغناطيسي" (Variation) ومكتوب على الخرائط البحرية لكل منطقة. قبل ما تطلع، حدد الاتجاه (Bearing) من المرسى إلى وجهتك واكتبه، وكذلك الاتجاه المعاكس للرجوع.</p>
-    <p><strong>نجم القطب الشمالي:</strong> في نصف الكرة الشمالي، نجم القطب (الجدي) يكون تقريبًا فوق الشمال الجغرافي تمامًا. تلقاه بسهولة من مجموعة الدب الأكبر: خذ النجمين في طرف "المغرفة" ومد خط بينهم لفوق حوالي خمس مرات المسافة بينهم.</p>
-    <p><strong>الشمس:</strong> تشرق تقريبًا من الشرق وتغرب تقريبًا من الغرب، وفي الظهر تكون في الجنوب لمن هو في نصف الكرة الشمالي شمال مدار السرطان.</p>
-    <div class="tip">تمرين: في رحلتك الجاية، طفِّ الـ GPS لفترة قصيرة في مكان آمن وحاول تعرف اتجاهك بالبوصلة والشمس فقط.</div>
-    <a class="back-top" href="#top">↑ رجوع للقائمة</a>
-  </article>
-
-  <!-- 9 -->
-  <article dir="rtl" class="post" id="post-9">
-    <h2>قواعد الطريق في البحر</h2>
-    <div class="post-meta">قوانين · 5 دقائق قراءة</div>
-    <p>مثل ما في الشارع قوانين مرور، في البحر قواعد دولية لمنع التصادم اسمها COLREGs، صدرت عن المنظمة البحرية الدولية سنة 1972. هذي أهم الأساسيات اللي تحتاجها كقارب صغير:</p>
-    <ul>
-      <li><strong>وجهًا لوجه:</strong> إذا قاربين بمحرك متجهين لبعض، كل واحد يلف لليمين (Starboard).</li>
-      <li><strong>التقاطع:</strong> القارب اللي يشوف الثاني على يمينه هو اللي يعطي الطريق.</li>
-      <li><strong>التجاوز:</strong> القارب اللي يتجاوز هو المسؤول إنه يبتعد، حتى لو كان شراعي.</li>
-      <li><strong>الشراع والمحرك:</strong> غالبًا قارب المحرك يعطي الطريق للقارب الشراعي، مع استثناءات مثل حالة التجاوز.</li>
-      <li><strong>السفن الكبيرة:</strong> في القنوات الضيقة، لا تعيق السفن الكبيرة اللي ما تقدر تتحرك إلا في الممر. هي ما تقدر توقف أو تلف بسرعة، فابتعد أنت مبكرًا.</li>
-    </ul>
-    <p>ودائمًا خلّ تغيير اتجاهك واضح وكبير ومبكر، عشان الطرف الثاني يفهم نيتك.</p>
-    <div class="tip">حتى لو كان لك الحق في الطريق، القاعدة تلزمك تتصرف إذا شفت إن التصادم ممكن يصير.</div>
-    <a class="back-top" href="#top">↑ رجوع للقائمة</a>
-  </article>
-
-  <!-- 10 -->
-  <article dir="rtl" class="post" id="post-10">
-    <h2>الإبحار في الخليج والبحر الأحمر</h2>
-    <div class="post-meta">رحلات · 5 دقائق قراءة</div>
-    <p>بحارنا جميلة بشكل مذهل: ماء صافي، شعاب مرجانية، وطقس مشمس أغلب السنة. لكن لها طبيعة خاصة لازم تحترمها.</p>
-    <ul>
-      <li><strong>الحرارة:</strong> في الصيف تتجاوز الحرارة 40 درجة بسهولة. أبحر الصبح بدري، واحمل ماء أكثر مما تتوقع، وظلل نفسك.</li>
-      <li><strong>الشعاب المرجانية:</strong> البحر الأحمر غني بالشعاب القريبة من السطح. تعلّم تميّز لون الماء: الأزرق الغامق عميق، والفيروزي الفاتح ضحل، والبني فيه شعاب قريبة. أبحر والشمس فوقك أو خلفك عشان تشوف بوضوح.</li>
-      <li><strong>رياح الشمال:</strong> في الخليج، رياح الشمال (الشمال الموسمي) تهب في أوقات من السنة وتكون قوية ومثيرة للغبار والموج، تابع النشرات قبل الطلعة.</li>
-      <li><strong>البيئة:</strong> لا ترمي المرساة فوق الشعاب، استخدم العوامات المخصصة إن وجدت، ولا تلمس المرجان أو تأخذ منه.</li>
-      <li><strong>الأنظمة:</strong> تأكد من تصاريح الإبحار والتسجيل المطلوبة من حرس الحدود والجهات المختصة في بلدك قبل أي رحلة.</li>
-    </ul>
-    <div class="tip">أجمل وقت للإبحار عندنا غالبًا من أواخر الخريف إلى الربيع، لما الحرارة معتدلة والبحر أهدأ.</div>
-    <a class="back-top" href="#top">↑ رجوع للقائمة</a>
-  </article>
-
 </div>
 
 <footer>

@@ -1,0 +1,32 @@
+/* ===== المدونة ===== */
+.blog-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(260px,1fr)); gap:16px; }
+.blog-card { display:flex; flex-direction:column; text-decoration:none; background:rgba(255,255,255,0.7);
+  border:1px solid rgba(160,190,220,0.5); border-radius:16px; overflow:hidden; backdrop-filter:blur(6px);
+  box-shadow:0 3px 14px rgba(80,120,170,0.08); transition:transform .25s, box-shadow .25s; }
+.blog-card:hover { transform:translateY(-4px); box-shadow:0 10px 26px rgba(80,120,170,0.18); }
+.blog-card .thumb { display:block; border-bottom:1px solid rgba(160,190,220,0.5); }
+.blog-card .thumb svg { width:100%; height:auto; display:block; }
+.blog-card .body { padding:14px 16px 16px; display:flex; flex-direction:column; gap:4px; flex:1; }
+.post-meta { color:#6f95bd; font-size:.8rem; font-style:italic; }
+.post-num { display:inline-block; min-width:26px; height:26px; line-height:26px; text-align:center; border-radius:50%;
+  background:#6f95bd; color:#fff; font-size:.8rem; margin-left:8px; }
+.blog-card h3 { font-family:'Aref Ruqaa',serif; color:#1e4a78; font-size:1.05rem; }
+.blog-card p { color:#3a5a7d; font-size:.88rem; line-height:1.8; flex:1; }
+.blog-card .more { color:#3a6288; font-size:.85rem; margin-top:4px; }
+.lang-note { text-align:center; background:rgba(255,255,255,0.6); border-radius:12px; padding:10px; color:#3a6288; margin-bottom:14px; direction:ltr; }
+
+article.post { background:rgba(255,255,255,0.72); border:1px solid rgba(160,190,220,0.5); border-right:4px solid #6f95bd;
+  border-radius:16px; padding:24px 28px; backdrop-filter:blur(6px); box-shadow:0 3px 14px rgba(80,120,170,0.08); }
+article.post p { color:#2f5279; font-size:1rem; margin-bottom:12px; }
+article.post ul, article.post ol { margin:6px 24px 14px 0; color:#2f5279; font-size:.97rem; }
+article.post li { margin-bottom:6px; }
+article.post .tip { background:rgba(176,204,230,0.38); border-radius:10px; padding:12px 16px; font-size:.93rem; color:#1e3d60; margin-top:8px; }
+article.post table { margin:10px 0 14px; }
+.post-header .post-meta { margin-top:4px; }
+.post-nav { display:flex; justify-content:space-between; gap:10px; flex-wrap:wrap; margin-top:20px; }
+.post-nav a { flex:1; min-width:200px; text-decoration:none; background:rgba(255,255,255,0.6); border:1px solid rgba(160,190,220,0.5);
+  border-radius:12px; padding:10px 14px; color:#2a5486; font-size:.9rem; transition:.25s; }
+.post-nav a:hover { background:rgba(111,149,189,0.2); }
+.post-nav a small { display:block; color:#6f95bd; font-size:.75rem; }
+.post-nav .center { flex:0 0 auto; min-width:auto; text-align:center; }
+@media (max-width:600px){ article.post{ padding:18px; } }
