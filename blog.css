@@ -116,5 +116,44 @@ article.post table { margin:10px 0 14px; }
 .post-nav a small { display:block; color:#6f95bd; font-size:.75rem; }
 .post-nav .center { flex:0 0 auto; min-width:auto; text-align:center; }
 
+
+/* ===== إظهار اللغة المختارة فقط ===== */
+html[lang=ar] [data-i18n-show=en], html[lang=ar] [data-i18n-show=zh],
+html[lang=en] [data-i18n-show=ar], html[lang=en] [data-i18n-show=zh],
+html[lang=zh] [data-i18n-show=ar], html[lang=zh] [data-i18n-show=en] { display:none !important; }
+/* ===== LTR (English / Chinese) ===== */
+article.post[dir=ltr] { border-right:1px solid rgba(160,190,220,0.5); border-left:4px solid #6f95bd; text-align:left; }
+article.post[lang=en], article.post[lang=en] p, article.post[lang=en] li, article.post[lang=en] td, article.post[lang=en] th, article.post[lang=en] summary, article.post[lang=en] blockquote, article.post[lang=en] h3, article.post[lang=en] b, article.post[lang=en] strong, article.post[lang=en] .box-t, article.post[lang=en] .formula { font-family:Georgia,'Times New Roman',serif; }
+article.post[lang=zh], article.post[lang=zh] p, article.post[lang=zh] li, article.post[lang=zh] td, article.post[lang=zh] th, article.post[lang=zh] summary, article.post[lang=zh] blockquote, article.post[lang=zh] h3, article.post[lang=zh] b, article.post[lang=zh] strong, article.post[lang=zh] .box-t, article.post[lang=zh] .formula { font-family:'PingFang SC','Microsoft YaHei','Noto Sans SC',system-ui,sans-serif; }
+article.post[lang=zh] { line-height:1.95; }
+article.post[dir=ltr] ul, article.post[dir=ltr] ol { margin:6px 0 14px 24px; }
+article.post[dir=ltr] .toc ol { margin:6px 0 0 22px !important; }
+article.post[dir=ltr] .box { border-right:none; border-left:5px solid; }
+article.post[dir=ltr] .box.fact { border-left-color:#5c87b5; } article.post[dir=ltr] .box.tip { border-left-color:#3f9a78; }
+article.post[dir=ltr] .box.warn { border-left-color:#d0604f; } article.post[dir=ltr] .box.note { border-left-color:#c9a03e; } article.post[dir=ltr] .box.story { border-left-color:#8a74b8; }
+article.post[dir=ltr] ol.steps { margin-left:0 !important; }
+article.post[dir=ltr] ol.steps li { padding:10px 14px 10px 52px; }
+article.post[dir=ltr] ol.steps li::before { right:auto; left:12px; }
+article.post[dir=ltr] ul.check { margin-left:0 !important; }
+article.post[dir=ltr] ul.check li { padding-right:0; padding-left:30px; }
+article.post[dir=ltr] ul.check li::before { right:auto; left:2px; }
+article.post[dir=ltr] ul.check li::after { right:auto; left:7px; }
+article.post[dir=ltr] details.quiz summary::before { margin-left:0; margin-right:10px; content:"?"; }
+article.post[dir=ltr] details.quiz summary::after { content:"  (tap to reveal)"; }
+article.post[lang=zh] details.quiz summary::after { content:"（点击查看答案）"; }
+article.post[dir=ltr] details.quiz[open] summary::after { content:""; }
+article.post[dir=ltr] .takeaways ul { margin:8px 0 6px 22px !important; }
+article.post[dir=ltr] .colors .sw { margin-left:0; margin-right:6px; }
+article.post[dir=ltr] th { text-align:left; }
+article.post[dir=ltr] h3::before { order:0; }
+html[dir=ltr] .feat-tag { right:auto; left:14px; }
+html[dir=ltr] .s-badge { right:auto; left:12px; }
+html[dir=ltr] .img-badge { left:auto; right:12px; }
+html[lang=en] .b-body h3, html[lang=en] .feat-body h3, html[lang=en] .feat-body p, html[lang=en] .meta, html[lang=en] .more, html[lang=en] .post-header h1, html[lang=en] .post-nav a, html[lang=en] .sec-title h2 { font-family:Georgia,'Times New Roman',serif; }
+html[lang=zh] .b-body h3, html[lang=zh] .feat-body h3, html[lang=zh] .feat-body p, html[lang=zh] .meta, html[lang=zh] .more, html[lang=zh] .post-header h1, html[lang=zh] .post-nav a, html[lang=zh] .sec-title h2 { font-family:'PingFang SC','Microsoft YaHei','Noto Sans SC',system-ui,sans-serif; }
+.post-nav .sp { flex:1; min-width:200px; }
+.post-nav a.nx { text-align:left; }
+html[dir=ltr] .post-nav a.nx { text-align:right; }
+
 @media (max-width:860px){ .b-grid,.s-grid{ grid-template-columns:repeat(2,1fr); } .feat-card{ grid-template-columns:1fr; } .feat-img{ min-height:220px; } }
 @media (max-width:560px){ .b-grid,.s-grid{ grid-template-columns:1fr; } .feat-body{ padding:18px; } .feat-body h3{ font-size:1.3rem; } article.post{ padding:18px; } }

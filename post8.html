@@ -14,7 +14,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
-<link rel="stylesheet" href="blog.css?v=4">
+<link rel="stylesheet" href="blog.css?v=5">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
@@ -41,14 +41,13 @@
 </div>
 
 <header class="post-header">
-  <p class="subtitle">المقالة 8 من 10</p>
-  <h1>الملاحة بالبوصلة والنجوم</h1>
-  <div class="post-meta">ملاحة · 10 دقائق قراءة</div>
+  <p class="subtitle"><span data-i18n-show="ar">المقالة 8 من 10</span><span data-i18n-show="en">Article 8 of 10</span><span data-i18n-show="zh">第 8 篇，共 10 篇</span></p>
+  <h1><span data-i18n-show="ar">الملاحة بالبوصلة والنجوم</span><span data-i18n-show="en">Navigating by Compass and Stars</span><span data-i18n-show="zh">用指南针和星星导航</span></h1>
+  <div class="post-meta"><span data-i18n-show="ar">ملاحة</span><span data-i18n-show="en">Navigation</span><span data-i18n-show="zh">导航</span> · <span data-i18n-show="ar">10 دقائق قراءة</span><span data-i18n-show="en">10 min read</span><span data-i18n-show="zh">10 分钟阅读</span></div>
 </header>
 
 <div class="container">
-  <div class="lang-note" data-i18n-show="en,zh" data-i18n="blog_note">Blog posts are written in Arabic.</div>
-  <article class="post" dir="rtl">
+  <article class="post" dir="rtl" lang="ar" data-i18n-show="ar">
 <p class="lead">أنت في عرض البحر، والشاشة اللي تعرض موقعك على الخريطة تطفي فجأة. البطارية خلصت، والجوال ما فيه شبكة، والشاطئ ما يبان. وش تسوي؟ البحّارة قبل مئات السنين كانوا يعبرون المحيطات بدون أي جهاز… وأنت تقدر تتعلم <strong>أسرارهم</strong>.</p>
 
 <div class="toc"><b>في هذه المقالة</b><ol>
@@ -96,11 +95,107 @@
 <li>ارتفاع نجم القطب ≈ خط عرضك.</li></ul></div>
 
   </article>
+  <article class="post" dir="ltr" lang="en" data-i18n-show="en">
+<p class="lead">You're out at sea and the screen showing your position suddenly goes dark. The battery is dead, the phone has no signal, and the shore is out of sight. What now? Sailors centuries ago crossed oceans without any device… and you can learn <strong>their secrets</strong>.</p>
 
-  <div class="post-nav" dir="rtl">
-    <a href="post7.html"><small>→ المقالة السابقة</small>صيانة القارب الخشبي</a>
-    <a class="center" href="blog.html">كل المقالات</a>
-    <a href="post9.html" style="text-align:left"><small>المقالة التالية ←</small>قواعد الطريق في البحر</a>
+<div class="toc"><b>In this article</b><ol>
+<li>The compass: how it works and how it lies</li><li>The nautical mile and its secret</li><li>Dead reckoning</li><li>The Pole Star: a compass in the sky</li><li>Sun and shadow</li></ol></div>
+
+<h3>The compass… and the two norths</h3>
+<p>A compass needle points to <strong>magnetic north</strong>, which is not the same as <strong>true north</strong> (the geographic North Pole). The difference is called "variation"; it changes from place to place, shifts slowly over the years, and is printed on nautical charts for each area.</p>
+<div class="box warn"><span class="box-t">Compasses get fooled</span><p>Nearby iron, magnets and electronics (even a phone or a speaker) can pull the needle off. This error is called "deviation". Keep the compass as far from metal as you can.</p></div>
+
+<h3>The nautical mile: measured from the size of the Earth</h3>
+<p>A nautical mile = 1,852 metres. Why such an odd number? Because it equals <strong>one minute of arc of latitude</strong> on the Earth's surface. Move north one full degree of latitude (60 minutes) and you've covered 60 nautical miles. That's why sailors measure distances directly on the side scale of the chart.</p>
+
+<h3>Dead reckoning: a simple equation that saves you</h3>
+<p>Before satellites, a sailor knew his position with this equation:</p>
+<div class="formula">Distance = Speed × Time</div>
+<ol class="steps">
+<li>Write down your starting point and the time.</li>
+<li>Note the compass course you're steering.</li>
+<li>Estimate your speed in knots.</li>
+<li>Every hour, work out the distance and plot it on the chart.</li>
+</ol>
+<div class="box tip"><span class="box-t">Example</span><p>You left at 8:00 on course 090 (east) at 4 knots. At 10:30 you're about 4 × 2.5 = 10 nautical miles east of your start. To return: the reciprocal course 270 (west) for the same distance — allowing for wind and current.</p></div>
+<blockquote class="pull">Before you leave, write your return course on paper. Paper never runs out of battery.</blockquote>
+
+<h3>The Pole Star: a compass in the sky</h3>
+<p>In the Northern Hemisphere the <strong>Pole Star</strong> (Polaris — called "al-Jadi" by Arab navigators) sits almost exactly above true north, and all the other stars turn around it. Even better: <strong>its height above the horizon in degrees roughly equals your latitude.</strong> In Mecca (about 21° N) you'll find it about 21 degrees up.</p>
+<ol class="steps">
+<li>Find the Big Dipper (the Plough): seven stars shaped like a ladle.</li>
+<li>Take the two stars at the end of the bowl, away from the handle.</li>
+<li>Extend a line upward about five times the distance between them.</li>
+<li>The first bright star you reach is the Pole Star. Directly below it = north.</li>
+</ol>
+<div class="box fact"><span class="box-t">Did you know?</span><p>A fist held at arm's length covers about 10 degrees of sky — so you can roughly measure the Pole Star's height with your fists!</p></div>
+
+<h3>Sun and shadow</h3>
+<div class="myth"><div><b>Myth</b><p>"The sun rises exactly in the east every day."</p></div><div><b>Fact</b><p>It rises due east only at the equinoxes (around 20 March and 22 September). In summer it rises north of east, and in winter south of east.</p></div></div>
+<p><strong>The shadow-stick method:</strong> push a stick into the ground and mark the tip of its shadow. Wait 15–20 minutes and mark the new tip. The line from the first mark to the second points roughly east, and a line at right angles gives you north and south. (Hard on a boat, but great on land or an island.)</p>
+
+<details class="quiz"><summary>Test yourself: you measure the Pole Star at about 26 degrees. Roughly where are you?</summary><p>At about 26° N latitude — around Manama in Bahrain, or near Dammam.</p></details>
+
+<div class="takeaways"><b>The 30-second summary</b><ul>
+<li>The compass points to magnetic north and is affected by nearby metal.</li>
+<li>Nautical mile = one minute of latitude = 1,852 m.</li>
+<li>Distance = speed × time: the basis of dead reckoning.</li>
+<li>Pole Star height ≈ your latitude.</li></ul></div>
+
+  </article>
+  <article class="post" dir="ltr" lang="zh" data-i18n-show="zh">
+<p class="lead">你在茫茫大海上，显示位置的屏幕突然黑了。电池没电，手机没信号，岸也看不见。怎么办？几百年前的水手们没有任何设备也能横渡大洋……而你也可以学会<strong>他们的秘密</strong>。</p>
+
+<div class="toc"><b>本文内容</b><ol>
+<li>指南针：原理以及它如何"撒谎"</li><li>海里及其秘密</li><li>航位推算</li><li>北极星：天上的指南针</li><li>太阳与影子</li></ol></div>
+
+<h3>指南针……和两个北方</h3>
+<p>指南针的指针指向<strong>磁北</strong>，它与<strong>真北</strong>（地理北极）并不相同。两者的差别叫"磁差"（Variation），它因地而异，并随着年份缓慢变化，每个海域的磁差都印在海图上。</p>
+<div class="box warn"><span class="box-t">指南针会被骗</span><p>附近的铁器、磁铁和电子设备（哪怕是一部手机或一个音箱）都可能让指针偏转。这种误差叫"自差"（Deviation）。尽量让指南针远离金属。</p></div>
+
+<h3>海里：用地球大小来度量</h3>
+<p>1海里＝1852米。为什么是这么奇怪的数字？因为它等于地球表面<strong>纬度的1角分</strong>。向北移动整整1度纬度（60角分），你就走了60海里。这就是为什么水手直接在海图侧边的刻度上量距离。</p>
+
+<h3>航位推算：一个救命的简单公式</h3>
+<p>在卫星出现之前，水手用这个公式知道自己的位置：</p>
+<div class="formula">距离 ＝ 速度 × 时间</div>
+<ol class="steps">
+<li>记下出发点和时间。</li>
+<li>记录你按指南针行驶的航向。</li>
+<li>估算你的速度（节）。</li>
+<li>每小时计算一次距离，并标在海图上。</li>
+</ol>
+<div class="box tip"><span class="box-t">例子</span><p>你8:00出发，航向090（正东），速度4节。到10:30时，你大约在出发点以东4 × 2.5 = 10海里处。返回时：反向航向270（正西），同样的距离——还要考虑风和水流。</p></div>
+<blockquote class="pull">出发前，把回程航向写在纸上。纸永远不会没电。</blockquote>
+
+<h3>北极星：天上的指南针</h3>
+<p>在北半球，<strong>北极星</strong>（阿拉伯航海家称之为"al-Jadi"）几乎正好位于真北上方，其他星星都围着它转。更妙的是：<strong>它在地平线上的高度（度数）大约等于你所在的纬度。</strong>在麦加（约北纬21°），你会看到它大约在21度的高度。</p>
+<ol class="steps">
+<li>找到北斗七星：七颗星组成一个勺子的形状。</li>
+<li>找到勺口末端、远离勺柄的那两颗星。</li>
+<li>从下往上沿它们的连线延长约五倍的距离。</li>
+<li>你遇到的第一颗亮星就是北极星。它的正下方＝北方。</li>
+</ol>
+<div class="box fact"><span class="box-t">你知道吗？</span><p>伸直手臂握拳，一个拳头大约遮住天空10度。所以你可以用拳头大致测量北极星的高度！</p></div>
+
+<h3>太阳与影子</h3>
+<div class="myth"><div><b>误区</b><p>"太阳每天都正好从东方升起。"</p></div><div><b>事实</b><p>只有在春分和秋分（约3月20日和9月22日）它才从正东升起。夏天从东偏北升起，冬天从东偏南升起。</p></div></div>
+<p><strong>立竿见影法：</strong>把一根木棍插在地上，标出影子的顶端。等15–20分钟后再标出新的影子顶端。从第一个标记到第二个标记的连线大致指向东方，与之垂直的线就是南北方向。（在船上很难做，但在陆地或岛上非常好用。）</p>
+
+<details class="quiz"><summary>考考你：你测得北极星高度约26度。你大概在哪里？</summary><p>大约北纬26°——在巴林的麦纳麦附近，或靠近达曼。</p></details>
+
+<div class="takeaways"><b>30秒总结</b><ul>
+<li>指南针指向磁北，会受附近金属影响。</li>
+<li>1海里＝纬度1角分＝1852米。</li>
+<li>距离＝速度×时间：航位推算的基础。</li>
+<li>北极星高度≈你的纬度。</li></ul></div>
+
+  </article>
+
+  <div class="post-nav">
+    <a href="post7.html"><small><span data-i18n-show="ar">→ المقالة السابقة</span><span data-i18n-show="en">← Previous</span><span data-i18n-show="zh">← 上一篇</span></small><span data-i18n-show="ar">صيانة القارب الخشبي</span><span data-i18n-show="en">Caring for a Wooden Boat</span><span data-i18n-show="zh">木船的保养</span></a>
+    <a class="center" href="blog.html"><span data-i18n-show="ar">كل المقالات</span><span data-i18n-show="en">All articles</span><span data-i18n-show="zh">全部文章</span></a>
+    <a href="post9.html" class="nx"><small><span data-i18n-show="ar">المقالة التالية ←</span><span data-i18n-show="en">Next →</span><span data-i18n-show="zh">下一篇 →</span></small><span data-i18n-show="ar">قواعد الطريق في البحر</span><span data-i18n-show="en">The Rules of the Road at Sea</span><span data-i18n-show="zh">海上避碰规则</span></a>
   </div>
 </div>
 
@@ -110,5 +205,10 @@
 </footer>
 
 <script src="lang.js"></script>
+<script>
+(function(){var t={"ar": "الملاحة بالبوصلة والنجوم", "en": "Navigating by Compass and Stars", "zh": "用指南针和星星导航"};function u(){var l=document.documentElement.lang||'ar';document.title=(t[l]||t.ar)+(l==='ar'?' — دليل البحر':l==='en'?' — Ships & Boats Guide':' — 船舶与船只指南');}
+new MutationObserver(u).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});u();})();
+</script>
+
 </body>
 </html>

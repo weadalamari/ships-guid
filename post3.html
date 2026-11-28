@@ -14,7 +14,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
-<link rel="stylesheet" href="blog.css?v=4">
+<link rel="stylesheet" href="blog.css?v=5">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
@@ -41,14 +41,13 @@
 </div>
 
 <header class="post-header">
-  <p class="subtitle">المقالة 3 من 10</p>
-  <h1>اقرأ الريح: مقياس بوفورت</h1>
-  <div class="post-meta">طقس · 9 دقائق قراءة</div>
+  <p class="subtitle"><span data-i18n-show="ar">المقالة 3 من 10</span><span data-i18n-show="en">Article 3 of 10</span><span data-i18n-show="zh">第 3 篇，共 10 篇</span></p>
+  <h1><span data-i18n-show="ar">اقرأ الريح: مقياس بوفورت</span><span data-i18n-show="en">Read the Wind: The Beaufort Scale</span><span data-i18n-show="zh">读懂风：蒲福风级</span></h1>
+  <div class="post-meta"><span data-i18n-show="ar">طقس</span><span data-i18n-show="en">Weather</span><span data-i18n-show="zh">天气</span> · <span data-i18n-show="ar">9 دقائق قراءة</span><span data-i18n-show="en">9 min read</span><span data-i18n-show="zh">9 分钟阅读</span></div>
 </header>
 
 <div class="container">
-  <div class="lang-note" data-i18n-show="en,zh" data-i18n="blog_note">Blog posts are written in Arabic.</div>
-  <article class="post" dir="rtl">
+  <article class="post" dir="rtl" lang="ar" data-i18n-show="ar">
 <p class="lead">قبل اختراع أجهزة قياس الريح الإلكترونية بزمن طويل، كان البحّار يطل من سطح السفينة على الماء ويقول: «الريح أربعة اليوم». كيف عرف؟ ما عنده جهاز… عنده <strong>عين مدرّبة ومقياس عبقري</strong> اخترعه بحّار قبل أكثر من مئتي سنة.</p>
 
 <div class="toc"><b>في هذه المقالة</b><ol>
@@ -107,11 +106,129 @@
 <li>الريح اللي وراك أقوى مما تحس فيها.</li></ul></div>
 
   </article>
+  <article class="post" dir="ltr" lang="en" data-i18n-show="en">
+<p class="lead">Long before electronic wind meters, a sailor would look over the side and say: "Force four today." How did he know? No instrument… just <strong>a trained eye and a brilliant scale</strong> invented by a sailor more than two hundred years ago.</p>
 
-  <div class="post-nav" dir="rtl">
-    <a href="post2.html"><small>→ المقالة السابقة</small>قائمة السلامة قبل كل رحلة</a>
-    <a class="center" href="blog.html">كل المقالات</a>
-    <a href="post4.html" style="text-align:left"><small>المقالة التالية ←</small>المد والجزر ببساطة</a>
+<div class="toc"><b>In this article</b><ol>
+<li>The story of Admiral Beaufort</li><li>The full scale from 0 to 12</li><li>Reading the sea with your eyes</li><li>Which forces suit your boat</li><li>Apparent wind vs true wind</li></ol></div>
+
+<h3>The story: a sailor who hated vague words</h3>
+<p>In 1805 the British naval officer <strong>Francis Beaufort</strong> was frustrated with ship logs: every captain wrote "strong wind" or "gentle breeze" as he pleased, with no way to compare one description to another. So he created a 13-step scale (0 to 12) linking each step to something you can <strong>see</strong>: the look of the water or the behaviour of the sails. Years later the Royal Navy adopted it, it spread worldwide, and it is still used in marine forecasts today.</p>
+<div class="box fact"><span class="box-t">Did you know?</span><p>At sea, wind speed is measured in knots. One knot = one nautical mile per hour = 1.852 km/h. So a 20-knot wind ≈ 37 km/h.</p></div>
+
+<h3>The full scale</h3>
+<div class="table-wrap"><table>
+<thead><tr><th>Force</th><th>Description</th><th>Knots</th><th>Sea state</th></tr></thead>
+<tbody>
+<tr><td>0</td><td>Calm</td><td>&lt; 1</td><td>Sea like a mirror</td></tr>
+<tr><td>1</td><td>Light air</td><td>1 – 3</td><td>Ripples like scales, no foam</td></tr>
+<tr><td>2</td><td>Light breeze</td><td>4 – 6</td><td>Small wavelets, glassy crests that don't break</td></tr>
+<tr><td>3</td><td>Gentle breeze</td><td>7 – 10</td><td>Crests begin to break, scattered foam</td></tr>
+<tr><td>4</td><td>Moderate breeze</td><td>11 – 16</td><td>Longer waves, frequent "white horses"</td></tr>
+<tr><td>5</td><td>Fresh breeze</td><td>17 – 21</td><td>Moderate waves, white foam everywhere, some spray</td></tr>
+<tr><td>6</td><td>Strong breeze</td><td>22 – 27</td><td>Large waves, extensive white crests</td></tr>
+<tr><td>7</td><td>Near gale</td><td>28 – 33</td><td>Sea heaps up, foam blown in streaks</td></tr>
+<tr><td>8</td><td>Gale</td><td>34 – 40</td><td>High waves, crests blown into spray</td></tr>
+<tr><td>9</td><td>Strong gale</td><td>41 – 47</td><td>Very high waves, spray reduces visibility</td></tr>
+<tr><td>10</td><td>Storm</td><td>48 – 55</td><td>Sea almost white, huge waves</td></tr>
+<tr><td>11</td><td>Violent storm</td><td>56 – 63</td><td>Exceptional waves that hide medium ships</td></tr>
+<tr><td>12</td><td>Hurricane force</td><td>64+</td><td>Air full of foam and spray, almost no visibility</td></tr>
+</tbody></table></div>
+
+<h3>Train your eye: three easy signs</h3>
+<ol class="steps">
+<li><strong>Mirror or soft ripples?</strong> You're at force 0–2. A perfect beginner's day.</li>
+<li><strong>"White horses" appearing?</strong> (white foam on wave crests) Scattered = 3; everywhere = about 4.</li>
+<li><strong>Spray flying off the crests?</strong> You're at 5 or more. Head back to harbour.</li>
+</ol>
+<blockquote class="pull">The sea writes its own weather report on its surface… you just have to learn to read the handwriting.</blockquote>
+
+<h3>What suits your boat?</h3>
+<div class="table-wrap"><table>
+<thead><tr><th>Boat / level</th><th>Safe</th><th>Caution</th><th>Stay ashore</th></tr></thead>
+<tbody>
+<tr><td>Kayak / beginner</td><td>0 – 2</td><td>3</td><td>4+</td></tr>
+<tr><td>Small sailboat / beginner</td><td>1 – 3</td><td>4</td><td>5+</td></tr>
+<tr><td>Small motorboat</td><td>0 – 3</td><td>4</td><td>5+</td></tr>
+</tbody></table></div>
+
+<h3>The "apparent wind" trap</h3>
+<p>When the boat is moving, the wind you feel on your face isn't the true wind; it's a mix of the true wind and the air created by your own motion. Sailing <strong>with</strong> the wind, it feels calmer than it is; turn <strong>into</strong> it and you'll be surprised how much stronger it is.</p>
+<div class="box warn"><span class="box-t">The classic trap</span><p>You head out with the wind behind you and everything feels lovely and calm… then you turn for home and find yourself fighting wind and waves while tired. Always plan the return from the start.</p></div>
+
+<details class="quiz"><summary>Test yourself: you see white foam on most wave crests, but no flying spray. Roughly what force?</summary><p>About force 4 (11–16 knots). Fine for an experienced sailor in a suitable boat, but not for a beginner in a small one.</p></details>
+
+<div class="takeaways"><b>The 30-second summary</b><ul>
+<li>The Beaufort scale turns the look of the sea into a number from 0 to 12.</li>
+<li>Widespread "white horses" ≈ force 4.</li>
+<li>Beginners sail in 1–3 and turn back if it builds.</li>
+<li>Wind behind you is stronger than it feels.</li></ul></div>
+
+  </article>
+  <article class="post" dir="ltr" lang="zh" data-i18n-show="zh">
+<p class="lead">在电子风速仪发明之前很久，水手只要从甲板上看一眼海面就会说："今天四级风。"他是怎么知道的？没有仪器……只有<strong>一双训练有素的眼睛，和两百多年前一位水手发明的天才等级表</strong>。</p>
+
+<div class="toc"><b>本文内容</b><ol>
+<li>蒲福将军的故事</li><li>0到12级完整等级表</li><li>用眼睛读懂大海</li><li>适合你的船的风级</li><li>视风与真风</li></ol></div>
+
+<h3>故事：一个讨厌模糊描述的水手</h3>
+<p>1805年，英国海军军官<strong>弗朗西斯·蒲福</strong>对航海日志很不满：每个船长都随心所欲地写"强风"或"微风"，根本没法比较。于是他创造了一个13级（0到12）的等级表，把每一级都和<strong>看得见</strong>的东西联系起来：海面的样子，或船帆的状态。多年后英国皇家海军采用了它，随后传遍全世界，至今仍用于海洋天气预报。</p>
+<div class="box fact"><span class="box-t">你知道吗？</span><p>在海上，风速用"节"来衡量。1节＝每小时1海里＝1.852公里/小时。所以20节的风≈37公里/小时。</p></div>
+
+<h3>完整等级表</h3>
+<div class="table-wrap"><table>
+<thead><tr><th>级别</th><th>名称</th><th>节</th><th>海面状况</th></tr></thead>
+<tbody>
+<tr><td>0</td><td>无风</td><td>&lt; 1</td><td>海面如镜</td></tr>
+<tr><td>1</td><td>软风</td><td>1 – 3</td><td>鱼鳞状涟漪，无浪花</td></tr>
+<tr><td>2</td><td>轻风</td><td>4 – 6</td><td>小波，波峰如玻璃，不破碎</td></tr>
+<tr><td>3</td><td>微风</td><td>7 – 10</td><td>波峰开始破碎，零星浪花</td></tr>
+<tr><td>4</td><td>和风</td><td>11 – 16</td><td>波浪变长，"白马"频繁出现</td></tr>
+<tr><td>5</td><td>清劲风</td><td>17 – 21</td><td>中浪，到处是白色浪花，有飞沫</td></tr>
+<tr><td>6</td><td>强风</td><td>22 – 27</td><td>大浪，白色浪峰大片出现</td></tr>
+<tr><td>7</td><td>疾风</td><td>28 – 33</td><td>海浪堆叠，浪花被吹成条纹</td></tr>
+<tr><td>8</td><td>大风</td><td>34 – 40</td><td>高浪，浪峰被吹成飞沫</td></tr>
+<tr><td>9</td><td>烈风</td><td>41 – 47</td><td>巨浪，飞沫影响能见度</td></tr>
+<tr><td>10</td><td>狂风</td><td>48 – 55</td><td>海面几乎全白，浪极高</td></tr>
+<tr><td>11</td><td>暴风</td><td>56 – 63</td><td>异常巨浪，可遮住中型船只</td></tr>
+<tr><td>12</td><td>飓风</td><td>64以上</td><td>空中充满浪花和飞沫，几乎看不见</td></tr>
+</tbody></table></div>
+
+<h3>训练你的眼睛：三个简单信号</h3>
+<ol class="steps">
+<li><strong>海面如镜或只有柔和涟漪？</strong>你处在0–2级。新手的完美日子。</li>
+<li><strong>出现了"白马"？</strong>（波峰上的白色浪花）零星＝3级，到处都是＝大约4级。</li>
+<li><strong>浪峰上开始飞起水沫？</strong>你处在5级或以上。返回港口吧。</li>
+</ol>
+<blockquote class="pull">大海把天气预报写在自己的表面上……你只需要学会读懂它的字迹。</blockquote>
+
+<h3>什么适合你的船？</h3>
+<div class="table-wrap"><table>
+<thead><tr><th>船型／水平</th><th>安全</th><th>谨慎</th><th>不要出海</th></tr></thead>
+<tbody>
+<tr><td>皮划艇／新手</td><td>0 – 2</td><td>3</td><td>4及以上</td></tr>
+<tr><td>小帆船／新手</td><td>1 – 3</td><td>4</td><td>5及以上</td></tr>
+<tr><td>小型机动艇</td><td>0 – 3</td><td>4</td><td>5及以上</td></tr>
+</tbody></table></div>
+
+<h3>"视风"陷阱</h3>
+<p>船在行进时，你脸上感觉到的风并不是真实的风，而是真风和你自身移动产生的气流的混合。<strong>顺风</strong>航行时，风感觉比实际更弱；一旦掉头<strong>逆风</strong>，你会惊讶地发现它强得多。</p>
+<div class="box warn"><span class="box-t">经典陷阱</span><p>你顺风出发，觉得一切美好平静……然后掉头回家，才发现自己在疲惫中与迎面的风浪搏斗。从一开始就要计划好回程。</p></div>
+
+<details class="quiz"><summary>考考你：你看到大多数浪峰上都有白色浪花，但没有飞沫。大约几级？</summary><p>大约4级（11–16节）。适合经验丰富的水手驾驶合适的船，但不适合驾驶小船的新手。</p></details>
+
+<div class="takeaways"><b>30秒总结</b><ul>
+<li>蒲福风级把海面的样子变成0到12的数字。</li>
+<li>"白马"遍布≈4级。</li>
+<li>新手在1–3级航行，风变大就返回。</li>
+<li>背后的风比感觉到的更强。</li></ul></div>
+
+  </article>
+
+  <div class="post-nav">
+    <a href="post2.html"><small><span data-i18n-show="ar">→ المقالة السابقة</span><span data-i18n-show="en">← Previous</span><span data-i18n-show="zh">← 上一篇</span></small><span data-i18n-show="ar">قائمة السلامة قبل كل رحلة</span><span data-i18n-show="en">The Safety Checklist Before Every Trip</span><span data-i18n-show="zh">每次出海前的安全清单</span></a>
+    <a class="center" href="blog.html"><span data-i18n-show="ar">كل المقالات</span><span data-i18n-show="en">All articles</span><span data-i18n-show="zh">全部文章</span></a>
+    <a href="post4.html" class="nx"><small><span data-i18n-show="ar">المقالة التالية ←</span><span data-i18n-show="en">Next →</span><span data-i18n-show="zh">下一篇 →</span></small><span data-i18n-show="ar">المد والجزر ببساطة</span><span data-i18n-show="en">Tides Made Simple</span><span data-i18n-show="zh">简单理解潮汐</span></a>
   </div>
 </div>
 
@@ -121,5 +238,10 @@
 </footer>
 
 <script src="lang.js"></script>
+<script>
+(function(){var t={"ar": "اقرأ الريح: مقياس بوفورت", "en": "Read the Wind: The Beaufort Scale", "zh": "读懂风：蒲福风级"};function u(){var l=document.documentElement.lang||'ar';document.title=(t[l]||t.ar)+(l==='ar'?' — دليل البحر':l==='en'?' — Ships & Boats Guide':' — 船舶与船只指南');}
+new MutationObserver(u).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});u();})();
+</script>
+
 </body>
 </html>
