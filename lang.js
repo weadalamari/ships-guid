@@ -28,8 +28,8 @@ console.log('lang.js v14 loaded');
       zh: '按英文或阿拉伯文搜索...'
     },
 
-    gl_h1:       { ar: 'المصطلحات البحرية', en: 'Maritime Glossary', zh: '海事术语' },
-    gl_subtitle: { ar: 'قاموس عربي / إنجليزي / صيني شامل', en: 'Arabic / English / Chinese Dictionary', zh: '阿拉伯语 / 英语 / 中文词典' },
+    gl_h1:       { ar: 'مصطلحات بحرية باللغة الإنجليزية', en: 'English Maritime Terms with Arabic Translation', zh: '英语海事术语（附阿拉伯语翻译）' },
+    gl_subtitle: { ar: 'قاموس إنجليزي – عربي – صيني: 167 مصطلح', en: 'English – Arabic – Chinese dictionary: 167 terms', zh: '英语–阿拉伯语–中文词典：167个术语' },
     gl_empty:    { ar: 'لا توجد نتائج مطابقة', en: 'No matching results', zh: '没有匹配的结果' },
 
     gl_col1:    { ar: 'الإنجليزي', en: 'English',  zh: '英文' },
