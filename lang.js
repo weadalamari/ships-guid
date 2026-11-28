@@ -12,6 +12,13 @@ console.log('lang.js v14 loaded');
     nav_websites: { ar: 'المواقع',       en: 'Websites',     zh: '网站' },
     nav_youtube:  { ar: 'يوتيوب',        en: 'YouTube',      zh: '视频' },
     nav_glossary: { ar: 'المصطلحات',     en: 'Glossary',     zh: '术语' },
+    nav_blog:     { ar: 'المدونة',       en: 'Blog',         zh: '博客' },
+
+    blog_h1:       { ar: 'مدونة البحر', en: 'Sea Blog', zh: '海洋博客' },
+    blog_subtitle: { ar: '10 مقالات لكل من يحب البحر والقوارب', en: '10 articles for everyone who loves the sea and boats', zh: '为热爱大海和船只的人准备的10篇文章' },
+    blog_note:     { ar: '', en: 'Blog posts are written in Arabic.', zh: '博客文章以阿拉伯语撰写。' },
+    idx_c_blog_h:  { ar: 'مدونة البحر', en: 'Sea Blog', zh: '海洋博客' },
+    idx_c_blog_p:  { ar: '10 مقالات عن السلامة، الرياح، المد، العقد، الملاحة وتاريخ سفن العرب.', en: '10 articles on safety, wind, tides, knots, navigation and the history of Arab ships.', zh: '10篇关于安全、风、潮汐、绳结、航海和阿拉伯船只历史的文章。' },
 
     footer_text: { ar: 'دليل البحر والقوارب', en: 'Ships & Boats Guide', zh: '船舶与船只指南' },
 
@@ -60,7 +67,7 @@ console.log('lang.js v14 loaded');
       zh: '从顶部菜单或下方卡片中选择一个部分，开始您的海洋之旅。'
     },
     idx_sec_h3: { ar: 'استكشف الأقسام', en: 'Explore Sections', zh: '探索部分' },
-    idx_sec_p:  { ar: 'ستة أبواب لعالم البحر', en: 'Six doors to the sea', zh: '通往海洋的六扇门' },
+    idx_sec_p:  { ar: 'سبعة أبواب لعالم البحر', en: 'Seven doors to the sea', zh: '通往海洋的七扇门' },
     idx_c_build_h:   { ar: 'كيف تبني قارب؟', en: 'How to Build a Boat?', zh: '如何造船？' },
     idx_c_build_p:   { ar: '7 خطوات عملية من اختيار النوع والمواد حتى الاختبار المائي في البحر.', en: '7 practical steps from choosing type and materials to sea trial.', zh: '从选择类型和材料到海上试验的7个实用步骤。' },
     idx_c_weather_h: { ar: 'الطقس والمد والجزر', en: 'Weather & Tides', zh: '天气与潮汐' },
@@ -227,7 +234,7 @@ console.log('lang.js v14 loaded');
     'مصطلحات بحرية إضافية': 'sec_extra'
   };
 
-  var NAV_ORDER = ['nav_home','nav_build','nav_weather','nav_books','nav_websites','nav_youtube','nav_glossary'];
+  var NAV_ORDER = ['nav_home','nav_build','nav_weather','nav_books','nav_websites','nav_youtube','nav_glossary','nav_blog'];
   var currentLang = 'ar';
 
   try {
